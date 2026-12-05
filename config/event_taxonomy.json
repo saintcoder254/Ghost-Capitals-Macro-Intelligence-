@@ -1,0 +1,21 @@
+{
+  "priority_currencies": ["USD"],
+  "gold_relevant_currencies": ["USD", "EUR", "GBP", "JPY", "CNY"],
+  "categories": {
+    "inflation": ["CPI", "Core CPI", "PPI", "Core PPI", "PCE", "Core PCE", "Import Prices", "Inflation Expectations"],
+    "employment": ["Nonfarm Payrolls", "Unemployment Rate", "Average Hourly Earnings", "ADP Employment", "JOLTS", "Initial Jobless Claims", "Continuing Claims", "Challenger Job Cuts"],
+    "central_banks": ["FOMC Rate Decision", "FOMC Minutes", "Fed Press Conference", "Fed Speeches", "Dot Plot", "ECB Decision", "BOE Decision", "BOJ Decision"],
+    "growth": ["GDP", "Retail Sales", "Industrial Production", "Durable Goods", "Personal Income", "Personal Spending", "Trade Balance"],
+    "business_activity": ["ISM Manufacturing PMI", "ISM Services PMI", "S&P Global PMI", "Consumer Confidence", "Michigan Sentiment"],
+    "financial_conditions": ["Treasury Auctions", "Treasury Yields", "Fed Funds Futures", "DXY", "Real Yields", "Credit Stress"],
+    "geopolitics": ["Sanctions", "Trade Restrictions", "Conflict Escalation", "Energy Supply Shock", "Central Bank Gold Purchases"]
+  },
+  "rules": {
+    "timezone": "Africa/Nairobi",
+    "require_source_url": true,
+    "require_published_at": true,
+    "social_posts_are_unverified_by_default": true,
+    "never_infer_actual_from_forecast": true,
+    "never_publish_uncalibrated_probability_as_model_confidence": true
+  }
+}
