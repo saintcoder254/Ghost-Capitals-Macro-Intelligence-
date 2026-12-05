@@ -1,47 +1,26 @@
 {
-  "status": "Scanner executed; source reachability checked",
-  "generated_at": "2026-12-05T07:28:01.074712+00:00",
+  "schema_version": "0.2",
+  "status": "WAITING_FOR_FRED_API_KEY",
+  "generated_at": null,
+  "timezone": "Africa/Nairobi",
   "gold_bias": "UNASSESSED",
-  "confidence": 0,
+  "confidence": null,
+  "assessment": {
+    "bias": "UNASSESSED",
+    "score": null,
+    "confidence": null,
+    "reason": "Add FRED_API_KEY to enable the macro observation pipeline.",
+    "method": "No score until required source data is available."
+  },
   "events": [],
   "updates": [],
-  "source_checks": [
-    {
-      "id": "bls_calendar",
-      "name": "BLS release calendar",
-      "url": "https://www.bls.gov/schedule/news_release/",
-      "http_status": 403,
-      "checked_at": "2026-12-05T07:28:01.074449+00:00",
-      "reachable": false,
-      "note": "Reachability check only; parse and validate structured release data before using it."
-    },
-    {
-      "id": "bea",
-      "name": "BEA news release schedule",
-      "url": "https://www.bea.gov/news/schedule",
-      "http_status": 200,
-      "checked_at": "2026-12-05T07:28:00.908011+00:00",
-      "reachable": true,
-      "note": "Reachability check only; parse and validate structured release data before using it."
-    },
-    {
-      "id": "fed",
-      "name": "Federal Reserve calendar",
-      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
-      "http_status": 200,
-      "checked_at": "2026-12-05T07:28:00.904027+00:00",
-      "reachable": true,
-      "note": "Reachability check only; parse and validate structured release data before using it."
-    },
-    {
-      "id": "treasury",
-      "name": "US Treasury announcements",
-      "url": "https://home.treasury.gov/news/press-releases",
-      "http_status": 200,
-      "checked_at": "2026-12-05T07:28:00.909222+00:00",
-      "reachable": true,
-      "note": "Reachability check only; parse and validate structured release data before using it."
-    }
-  ],
-  "integrity_note": "No forecasts or directional bias are generated from source reachability alone."
+  "market_data": [],
+  "source_checks": [],
+  "coverage": {
+    "fred_series_requested": 14,
+    "fred_series_received": 0,
+    "calendar_events_parsed": 0,
+    "news_items_ingested": 0
+  },
+  "integrity_note": "Calendar and consensus ingestion are not yet implemented. Macro bias is not an entry signal."
 }
