@@ -28,7 +28,8 @@ def _forecast_next(values: list[float], window: int = 3) -> float:
     recent = changes[-window:]
     centre = median(recent)
     # Limit influence of a single extreme recent change.
-    clipped = [max(centre * 3, min(x, centre * 3)) if centre != 0 else x for x in recent]
+    limit = 3 * max(abs(centre), 1e-9)
+    clipped = [max(-limit, min(x, limit)) for x in recent]
     return values[-1] + mean(clipped)
 
 
