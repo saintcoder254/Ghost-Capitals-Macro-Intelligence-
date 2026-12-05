@@ -27,8 +27,7 @@ CREATE TABLE IF NOT EXISTS macro_consensus (
   source TEXT NOT NULL,
   source_url TEXT NOT NULL,
   captured_at TIMESTAMPTZ NOT NULL,
-  created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
-  CHECK (captured_at < COALESCE((SELECT scheduled_at FROM macro_events WHERE macro_events.id = event_id), captured_at + interval '1 second'))
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS idx_macro_consensus_series_period ON macro_consensus(series_id, observation_date);
 CREATE INDEX IF NOT EXISTS idx_macro_consensus_captured ON macro_consensus(captured_at);
