@@ -174,6 +174,14 @@ async def run() -> dict[str, Any]:
         market_data = await asyncio.gather(*(fetch_fred_series(client, sid, meta) for sid, meta in SERIES.items())) if FRED_KEY else []
     assessment = assess_macro_bias(market_data)
     events = calendar.get("events", [])
+    manual_events_path = Path(os.getenv("MANUAL_EVENTS_PATH", "data/manual_calendar_events.json"))
+    if manual_events_path.exists():
+        try:
+            manual_events = json.loads(manual_events_path.read_text(encoding="utf-8"))
+            if isinstance(manual_events, list):
+                events.extend(manual_events)
+        except (json.JSONDecodeError, OSError):
+            pass
     updates = [item for feed in feeds for item in feed.get("items", [])]
     snapshot = {
         "schema_version": "0.3", "status": "LIVE_DATA" if market_data else "WAITING_FOR_FRED_API_KEY",
