@@ -9,6 +9,9 @@ on:
       - "config/**"
   schedule:
     - cron: "7 * * * *"
+concurrency:
+  group: macro-intelligence-scan
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -33,5 +36,9 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/snapshot.json
-            git diff --cached --quiet || (git commit -m "Update macro data snapshot" && git push)
+            if ! git diff --cached --quiet; then
+              git commit -m "Update macro data snapshot"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
           fi
