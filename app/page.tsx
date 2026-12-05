@@ -16,6 +16,7 @@ type Snapshot = {
   coverage?: { fred_series_requested?: number; fred_series_received?: number; calendar_events_parsed?: number; news_items_ingested?: number };
   forecasting?: { status?: string; reason?: string; consensus_items?: number; surprise_probabilities?: number | null; calibrated_confidence?: number | null };
   integrity_note?: string;
+  forecasting?: { status?: string; forecasts?: { series_id: string; name: string; status: string; forecast_next_value?: number; backtest?: { mae?: number | null; rmse?: number | null; directional_accuracy_pct?: number | null; test_observations?: number } }[]; consensus_surprise_model?: { status?: string; reason?: string } };
 };
 
 async function getSnapshot(): Promise<Snapshot> {
@@ -78,10 +79,14 @@ export default async function Home() {
           <small>{row.change == null ? "Change unavailable" : `Latest observation change: ${fmt(row.change, row.unit)}`} · <a href={row.source_url} target="_blank" rel="noreferrer">FRED source</a></small>
         </li>)}</ul> : <p className="muted">No FRED observations loaded. Check the FRED API secret and worker run.</p>}
       </Panel>
-      <Panel title="Forecasting readiness">
+      <Panel title="Baseline macro forecasts">
         <p>Status: {data.forecasting?.status ?? "NOT ASSESSED"}</p>
-        <p>Consensus records: {data.forecasting?.consensus_items ?? 0}</p>
-        <p className="muted">{data.forecasting?.reason ?? "Forecast probabilities require archived consensus and timestamped pre-release estimates."}</p>
+        {data.forecasting?.forecasts?.length ? <ul>{data.forecasting.forecasts.map(item=><li key={item.series_id}>
+          <b>{item.name}</b>
+          <span>{item.status === "BASELINE_ONLY" ? "Next-value baseline: " + item.forecast_next_value : item.status}</span>
+          <small>{item.backtest ? "Walk-forward MAE " + (item.backtest.mae ?? "—") + " · RMSE " + (item.backtest.rmse ?? "—") + " · Direction accuracy " + (item.backtest.directional_accuracy_pct ?? "—") + "% · " + item.backtest.test_observations + " tests" : "Insufficient history for validation"}</small>
+        </li>)}</ul> : <p className="muted">Forecasts will appear after the next successful scan.</p>}
+        <p className="muted">{data.forecasting?.consensus_surprise_model?.reason ?? "Consensus-surprise probabilities remain disabled until a timestamped consensus archive is connected."}</p>
       </Panel>
       <Panel title="Source coverage">
         <p>FRED series: {data.coverage?.fred_series_received ?? 0} / {data.coverage?.fred_series_requested ?? 0} received</p>
