@@ -7,13 +7,14 @@ type MarketDatum = {
   latest?: Observation; previous?: Observation; change?: number;
   source: string; source_url: string; status: string; error?: string;
 };
+type EventItem = { id: string; name: string; date: string; timezone?: string; importance?: string; status?: string; source?: string; source_url?: string; date_only?: boolean; note?: string };
+type UpdateItem = { id: string; title: string; source: string; url: string; published_at?: string | null; classification: string; verification?: string };
 type Snapshot = {
   status: string; generated_at?: string; gold_bias?: string; confidence?: number | null;
-  events?: { name: string; date?: string; importance?: string; status?: string }[];
-  updates?: { title: string; source: string; published_at?: string; classification: string }[];
-  market_data?: MarketDatum[];
+  events?: EventItem[]; updates?: UpdateItem[]; market_data?: MarketDatum[];
   assessment?: { reason?: string; method?: string; score?: number | null };
   coverage?: { fred_series_requested?: number; fred_series_received?: number; calendar_events_parsed?: number; news_items_ingested?: number };
+  forecasting?: { status?: string; reason?: string; consensus_items?: number; surprise_probabilities?: number | null; calibrated_confidence?: number | null };
   integrity_note?: string;
 };
 
@@ -44,36 +45,51 @@ function fmt(value?: number, unit?: string) {
 export default async function Home() {
   const data = await getSnapshot();
   const rows = data.market_data ?? [];
+  const events = data.events ?? [];
+  const updates = data.updates ?? [];
   return <main className="shell">
     <header className="top">
-      <div><div className="eyebrow">GHOST CAPITALS / RESEARCH SYSTEM</div><h1>Macro Intelligence</h1><p>Evidence-led macro context for XAUUSD</p></div>
+      <div><div className="eyebrow">GHOST CAPITALS / RESEARCH SYSTEM</div><h1>Macro Intelligence</h1><p>Evidence-led macro context and event monitoring for XAUUSD</p></div>
       <span className="status">{data.status ?? "NO SNAPSHOT"}</span>
     </header>
     <section className="hero">
       <div><div className="eyebrow">CURRENT MACRO ASSESSMENT</div><div className="bias">{data.gold_bias ?? "UNASSESSED"}</div>
         <p>{data.assessment?.reason ?? "Directional bias is withheld until the required macro observations are available."}</p></div>
-      <div className="metric"><span>Calibrated confidence</span><strong>{data.confidence == null ? "N/A" : `${data.confidence}%`}</strong><small>No calibrated model confidence published yet</small></div>
+      <div className="metric"><span>Calibrated confidence</span><strong>{data.confidence == null ? "N/A" : `${data.confidence}%`}</strong><small>Not published until validated out-of-sample</small></div>
     </section>
     <div className="grid">
+      <Panel title="Upcoming high-impact economic releases">
+        {events.length ? <ul>{events.map(e=><li key={e.id}>
+          <b>{e.name}</b><span>{e.date} · {e.importance ?? "Unrated"} · {e.status ?? "Scheduled"}</span>
+          <small>{e.date_only ? "Date confirmed; exact release time and consensus unavailable from this feed." : e.note}</small>
+          {e.source_url && <small><a href={e.source_url} target="_blank" rel="noreferrer">Official schedule source</a></small>}
+        </li>)}</ul> : <p className="muted">No qualifying future release dates were returned by the FRED calendar endpoint. This does not mean there are no upcoming releases.</p>}
+      </Panel>
+      <Panel title="Official macro intelligence updates">
+        {updates.length ? <ul>{updates.map(u=><li key={u.id}>
+          <b><a href={u.url} target="_blank" rel="noreferrer">{u.title}</a></b>
+          <span>{u.source} · {u.classification}</span>
+          <small>{u.published_at ?? "Publication timestamp unavailable"} · {u.verification}</small>
+        </li>)}</ul> : <p className="muted">No official feed headlines retrieved in the latest scan.</p>}
+      </Panel>
       <Panel title="Macro market observations">
         {rows.length ? <ul>{rows.map(row => <li key={row.series_id}>
           <b>{row.name}</b><span>{row.latest ? `${fmt(row.latest.value, row.unit)} · ${row.latest.date}` : row.status}</span>
-          <small>{row.change == null ? "Change unavailable" : `Latest observation change: ${fmt(row.change, row.unit)}`} · <a href={row.source_url} target="_blank" rel="noreferrer">Source</a></small>
-        </li>)}</ul> : <p className="muted">No FRED observations loaded. Add FRED_API_KEY to the worker environment and run the scanner.</p>}
+          <small>{row.change == null ? "Change unavailable" : `Latest observation change: ${fmt(row.change, row.unit)}`} · <a href={row.source_url} target="_blank" rel="noreferrer">FRED source</a></small>
+        </li>)}</ul> : <p className="muted">No FRED observations loaded. Check the FRED API secret and worker run.</p>}
       </Panel>
-      <Panel title="Upcoming economic events">
-        {data.events?.length ? <ul>{data.events.map((e,i)=><li key={i}><b>{e.name}</b><span>{e.date ?? "Time pending"} · {e.importance ?? "Unrated"}</span></li>)}</ul> : <p className="muted">Calendar ingestion is not implemented yet. Official calendar pages are currently checked for reachability only.</p>}
+      <Panel title="Forecasting readiness">
+        <p>Status: {data.forecasting?.status ?? "NOT ASSESSED"}</p>
+        <p>Consensus records: {data.forecasting?.consensus_items ?? 0}</p>
+        <p className="muted">{data.forecasting?.reason ?? "Forecast probabilities require archived consensus and timestamped pre-release estimates."}</p>
       </Panel>
       <Panel title="Source coverage">
         <p>FRED series: {data.coverage?.fred_series_received ?? 0} / {data.coverage?.fred_series_requested ?? 0} received</p>
-        <p>Parsed calendar events: {data.coverage?.calendar_events_parsed ?? 0}</p>
-        <p>News items ingested: {data.coverage?.news_items_ingested ?? 0}</p>
-      </Panel>
-      <Panel title="Material intelligence updates">
-        {data.updates?.length ? <ul>{data.updates.map((u,i)=><li key={i}><b>{u.title}</b><span>{u.source} · {u.classification}</span></li>)}</ul> : <p className="muted">No news intelligence feed connected.</p>}
+        <p>Upcoming releases: {data.coverage?.calendar_events_parsed ?? 0}</p>
+        <p>Official feed headlines: {data.coverage?.news_items_ingested ?? 0}</p>
       </Panel>
     </div>
-    <Panel title="Trap Model execution bridge">
+    <Panel title="Ghost Capitals Trap Model execution bridge">
       <p>Macro bias → HTF liquidity objective → inducement → liquidity sweep → rejection/acceptance → BOS → risk-defined execution.</p>
       <p className="muted">Macro bias is context, never an entry trigger. Require independent price-structure confirmation.</p>
       {data.integrity_note && <p className="muted">{data.integrity_note}</p>}
