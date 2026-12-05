@@ -57,7 +57,7 @@ def now_iso() -> str:
 
 async def fetch_fred_series(client: httpx.AsyncClient, series_id: str, meta: tuple[str, str, str]) -> dict[str, Any]:
     label, category, unit = meta
-    params = {"series_id": series_id, "api_key": FRED_KEY, "file_type": "json", "sort_order": "desc", "limit": 3}
+    params = {"series_id": series_id, "api_key": FRED_KEY, "file_type": "json", "sort_order": "desc", "limit": 48}
     try:
         response = await client.get(f"{FRED_API}/series/observations", params=params)
         response.raise_for_status()
@@ -67,7 +67,7 @@ async def fetch_fred_series(client: httpx.AsyncClient, series_id: str, meta: tup
         previous = observations[1] if len(observations) > 1 else None
         change = round(latest["value"] - previous["value"], 6) if latest and previous else None
         return {"series_id": series_id, "name": label, "category": category, "unit": unit,
-                "latest": latest, "previous": previous, "change": change,
+                "latest": latest, "previous": previous, "change": change, "history": list(reversed(observations)),
                 "source": "Federal Reserve Bank of St. Louis FRED",
                 "source_url": f"https://fred.stlouisfed.org/series/{series_id}",
                 "retrieved_at": now_iso(), "status": "ok" if latest else "empty"}
