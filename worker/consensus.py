@@ -26,6 +26,14 @@ def load_consensus_archive(path: Path = ARCHIVE_PATH) -> list[dict[str, Any]]:
         required = ("series_id", "observation_date", "release_date", "consensus_value", "unit", "captured_at", "source", "source_url")
         if not all(row.get(k) not in (None, "") for k in required):
             continue
+        from datetime import datetime
+        try:
+            captured = datetime.fromisoformat(str(row["captured_at"]).replace("Z", "+00:00"))
+            released = datetime.fromisoformat(str(row["release_date"]).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if captured.tzinfo is None or released.tzinfo is None or captured >= released:
+            continue
         if row.get("actual_value") is not None and not row.get("actual_source_url"):
             continue
         valid.append(row)
