@@ -1,7 +1,7 @@
 {
-  "schema_version": "0.2",
+  "schema_version": "0.3",
   "status": "LIVE_DATA",
-  "generated_at": "2026-12-05T08:55:45.443290+00:00",
+  "generated_at": "2026-12-05T08:59:05.555418+00:00",
   "timezone": "Africa/Nairobi",
   "gold_bias": "MIXED",
   "confidence": null,
@@ -18,7 +18,145 @@
     "method": "Uncalibrated directional heuristic. Not a probability, forecast or trade entry."
   },
   "events": [],
-  "updates": [],
+  "calendar_status": "ok",
+  "calendar_error": null,
+  "updates": [
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "published_at": "Fri, 4 Dec 2026 21:30:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "published_at": "Tue, 1 Dec 2026 21:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "published_at": "Tue, 24 Nov 2026 19:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+      "title": "Federal Reserve announces College Fed Challenge winners",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+      "published_at": "Fri, 20 Nov 2026 21:15:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+      "published_at": "Fri, 20 Nov 2026 15:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+      "published_at": "Thu, 19 Nov 2026 16:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "published_at": "Wed, 18 Nov 2026 19:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+      "title": "Agencies extend comment period for proposed third-party risk management guidance",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+      "published_at": "Fri, 13 Nov 2026 21:15:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+      "published_at": "Thu, 12 Nov 2026 18:30:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "published_at": "Thu, 12 Nov 2026 17:45:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+      "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+      "published_at": "Thu, 12 Nov 2026 16:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+      "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+      "published_at": "Mon, 9 Nov 2026 21:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+      "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+      "published_at": "Thu, 5 Nov 2026 16:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    }
+  ],
   "market_data": [
     {
       "series_id": "DGS10",
@@ -36,7 +174,7 @@
       "change": 0.01,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "retrieved_at": "2026-12-05T08:55:45.315968+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.353418+00:00",
       "status": "ok"
     },
     {
@@ -55,7 +193,7 @@
       "change": 0.04,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DFII10",
-      "retrieved_at": "2026-12-05T08:55:45.359719+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.361646+00:00",
       "status": "ok"
     },
     {
@@ -74,7 +212,7 @@
       "change": -0.1153,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-      "retrieved_at": "2026-12-05T08:55:45.340528+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.344367+00:00",
       "status": "ok"
     },
     {
@@ -93,7 +231,7 @@
       "change": -0.0087,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
-      "retrieved_at": "2026-12-05T08:55:45.442417+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.554646+00:00",
       "status": "ok"
     },
     {
@@ -112,7 +250,7 @@
       "change": 0.52,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-      "retrieved_at": "2026-12-05T08:55:45.368263+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.502004+00:00",
       "status": "ok"
     },
     {
@@ -131,7 +269,7 @@
       "change": 3.95,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "retrieved_at": "2026-12-05T08:55:45.395479+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.378345+00:00",
       "status": "ok"
     },
     {
@@ -150,7 +288,7 @@
       "change": 0.08,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "retrieved_at": "2026-12-05T08:55:45.284171+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.551106+00:00",
       "status": "ok"
     },
     {
@@ -169,7 +307,7 @@
       "change": 1.178,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-      "retrieved_at": "2026-12-05T08:55:45.374056+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.362067+00:00",
       "status": "ok"
     },
     {
@@ -188,7 +326,7 @@
       "change": 1.004,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
-      "retrieved_at": "2026-12-05T08:55:45.338136+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.365286+00:00",
       "status": "ok"
     },
     {
@@ -207,7 +345,7 @@
       "change": 0.42,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PCEPI",
-      "retrieved_at": "2026-12-05T08:55:45.299607+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.413838+00:00",
       "status": "ok"
     },
     {
@@ -226,7 +364,7 @@
       "change": 0.383,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
-      "retrieved_at": "2026-12-05T08:55:45.422182+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.516916+00:00",
       "status": "ok"
     },
     {
@@ -245,7 +383,7 @@
       "change": -6.0,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
-      "retrieved_at": "2026-12-05T08:55:45.274026+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.443944+00:00",
       "status": "ok"
     },
     {
@@ -264,7 +402,7 @@
       "change": -0.1,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/UNRATE",
-      "retrieved_at": "2026-12-05T08:55:45.436544+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.406967+00:00",
       "status": "ok"
     },
     {
@@ -283,7 +421,7 @@
       "change": 0.0,
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-      "retrieved_at": "2026-12-05T08:55:45.411227+00:00",
+      "retrieved_at": "2026-12-05T08:59:05.529342+00:00",
       "status": "ok"
     }
   ],
@@ -293,43 +431,201 @@
       "name": "BLS release calendar",
       "url": "https://www.bls.gov/schedule/news_release/",
       "http_status": 403,
-      "checked_at": "2026-12-05T08:55:44.625120+00:00",
+      "checked_at": "2026-12-05T08:59:04.396380+00:00",
       "reachable": false,
-      "note": "Reachability only; this page is not parsed into calendar events."
+      "note": "Reachability only; calendar events come from the FRED release-date API."
     },
     {
       "id": "bea_calendar",
       "name": "BEA release schedule",
       "url": "https://www.bea.gov/news/schedule",
       "http_status": 200,
-      "checked_at": "2026-12-05T08:55:44.833126+00:00",
+      "checked_at": "2026-12-05T08:59:04.456701+00:00",
       "reachable": true,
-      "note": "Reachability only; this page is not parsed into calendar events."
+      "note": "Reachability only; calendar events come from the FRED release-date API."
     },
     {
       "id": "fed_calendar",
       "name": "Federal Reserve calendar",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "http_status": 200,
-      "checked_at": "2026-12-05T08:55:44.645125+00:00",
+      "checked_at": "2026-12-05T08:59:04.453841+00:00",
       "reachable": true,
-      "note": "Reachability only; this page is not parsed into calendar events."
+      "note": "Reachability only; calendar events come from the FRED release-date API."
     },
     {
       "id": "treasury",
       "name": "US Treasury announcements",
       "url": "https://home.treasury.gov/news/press-releases",
       "http_status": 200,
-      "checked_at": "2026-12-05T08:55:44.587779+00:00",
+      "checked_at": "2026-12-05T08:59:04.345644+00:00",
       "reachable": true,
-      "note": "Reachability only; this page is not parsed into calendar events."
+      "note": "Reachability only; calendar events come from the FRED release-date API."
+    }
+  ],
+  "news_feed_checks": [
+    {
+      "feed": "fed_press",
+      "status": "ok",
+      "items": [
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+          "title": "Federal Reserve Board announces approval of application by First Bancorp",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+          "published_at": "Fri, 4 Dec 2026 21:30:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+          "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+          "published_at": "Tue, 1 Dec 2026 21:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+          "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+          "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+          "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+          "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+          "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+          "published_at": "Tue, 24 Nov 2026 19:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+          "title": "Federal Reserve announces College Fed Challenge winners",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+          "published_at": "Fri, 20 Nov 2026 21:15:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+          "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+          "published_at": "Fri, 20 Nov 2026 15:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+          "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+          "published_at": "Thu, 19 Nov 2026 16:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+          "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+          "published_at": "Wed, 18 Nov 2026 19:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+          "title": "Agencies extend comment period for proposed third-party risk management guidance",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+          "published_at": "Fri, 13 Nov 2026 21:15:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+          "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+          "published_at": "Thu, 12 Nov 2026 18:30:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+          "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+          "published_at": "Thu, 12 Nov 2026 17:45:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+          "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+          "published_at": "Thu, 12 Nov 2026 16:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+          "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+          "published_at": "Mon, 9 Nov 2026 21:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+          "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+          "published_at": "Thu, 5 Nov 2026 16:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        }
+      ],
+      "retrieved_at": "2026-12-05T08:59:04.423074+00:00"
+    },
+    {
+      "feed": "bls_news",
+      "status": "error",
+      "items": [],
+      "error": "Client error '403 Forbidden' for url 'https://www.bls.gov/feed/bls_latest.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "retrieved_at": "2026-12-05T08:59:04.395958+00:00"
     }
   ],
   "coverage": {
     "fred_series_requested": 14,
     "fred_series_received": 14,
     "calendar_events_parsed": 0,
-    "news_items_ingested": 0
+    "news_items_ingested": 15
   },
-  "integrity_note": "FRED observations provide macro context, not a release calendar or consensus feed. No event forecast, consensus surprise probability, or calibrated confidence is generated. Macro bias is not an entry signal; require HTF liquidity and Trap Model confirmation."
+  "forecasting": {
+    "status": "NOT_ENABLED",
+    "reason": "A consensus history and timestamped pre-release forecast archive are required before probabilities can be estimated or calibrated.",
+    "consensus_items": 0,
+    "surprise_probabilities": null,
+    "calibrated_confidence": null
+  },
+  "integrity_note": "Calendar dates are sourced from FRED release metadata; event times and consensus are not provided here. Official RSS headlines are not interpreted as trade signals. No event surprise forecast or calibrated confidence is generated. Macro bias is context only; require HTF liquidity and Trap Model confirmation."
 }
