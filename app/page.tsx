@@ -14,6 +14,7 @@ type Snapshot = {
   events?: EventItem[]; updates?: UpdateItem[]; market_data?: MarketDatum[];
   assessment?: { reason?: string; method?: string; score?: number | null };
   coverage?: { fred_series_requested?: number; fred_series_received?: number; calendar_events_parsed?: number; news_items_ingested?: number };
+  consensus?: { status?: string; archive_records?: number; matched_actuals?: number; unmatched_actuals?: number; series?: { series_id: string; status: string; matched_releases?: number; positive_surprise_frequency?: number | null; negative_surprise_frequency?: number | null; mean_surprise?: number | null }[]; limitations?: string[] };
   integrity_note?: string;
   forecasting?: { status?: string; forecasts?: { series_id: string; name: string; status: string; forecast_next_value?: number; backtest?: { mae?: number | null; rmse?: number | null; directional_accuracy_pct?: number | null; test_observations?: number } }[]; consensus_surprise_model?: { status?: string; reason?: string } };
 };
@@ -86,6 +87,15 @@ export default async function Home() {
           <small>{item.backtest ? "Walk-forward MAE " + (item.backtest.mae ?? "—") + " · RMSE " + (item.backtest.rmse ?? "—") + " · Direction accuracy " + (item.backtest.directional_accuracy_pct ?? "—") + "% · " + item.backtest.test_observations + " tests" : "Insufficient history for validation"}</small>
         </li>)}</ul> : <p className="muted">Forecasts will appear after the next successful scan.</p>}
         <p className="muted">{data.forecasting?.consensus_surprise_model?.reason ?? "Consensus-surprise probabilities remain disabled until a timestamped consensus archive is connected."}</p>
+      </Panel>
+      <Panel title="Consensus and surprise archive">
+        <p>Status: {data.consensus?.status ?? "NO ARCHIVE"}</p>
+        <p>Archived records: {data.consensus?.archive_records ?? 0} · Matched actuals: {data.consensus?.matched_actuals ?? 0}</p>
+        {data.consensus?.series?.length ? <ul>{data.consensus.series.map(item=><li key={item.series_id}>
+          <b>{item.series_id}</b><span>{item.status} · {item.matched_releases ?? 0} matched releases</span>
+          <small>{item.positive_surprise_frequency == null ? "Insufficient historical sample" : "Above-consensus frequency: " + (item.positive_surprise_frequency * 100).toFixed(1) + "% · Below: " + ((item.negative_surprise_frequency ?? 0) * 100).toFixed(1) + "%"}</small>
+        </li>)}</ul> : <p className="muted">No timestamped consensus records have been imported. Surprise probabilities remain unavailable.</p>}
+        <p className="muted">Historical frequencies are descriptive base rates, not event-specific forecasts.</p>
       </Panel>
       <Panel title="Source coverage">
         <p>FRED series: {data.coverage?.fred_series_received ?? 0} / {data.coverage?.fred_series_requested ?? 0} received</p>
