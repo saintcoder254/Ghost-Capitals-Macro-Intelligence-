@@ -14,12 +14,16 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r worker/requirements.txt
-      - run: python -m worker.main
+      - name: Run macro ingestion
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          SNAPSHOT_PATH: data/snapshot.json
+        run: python -m worker.main
       - name: Commit scanner snapshot
         run: |
           if [ -f data/snapshot.json ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/snapshot.json
-            git diff --cached --quiet || (git commit -m "Update macro source scan snapshot" && git push)
+            git diff --cached --quiet || (git commit -m "Update macro data snapshot" && git push)
           fi
