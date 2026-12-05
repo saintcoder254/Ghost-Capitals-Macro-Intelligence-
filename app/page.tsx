@@ -14,7 +14,6 @@ type Snapshot = {
   events?: EventItem[]; updates?: UpdateItem[]; market_data?: MarketDatum[];
   assessment?: { reason?: string; method?: string; score?: number | null };
   coverage?: { fred_series_requested?: number; fred_series_received?: number; calendar_events_parsed?: number; news_items_ingested?: number };
-  forecasting?: { status?: string; reason?: string; consensus_items?: number; surprise_probabilities?: number | null; calibrated_confidence?: number | null };
   integrity_note?: string;
   forecasting?: { status?: string; forecasts?: { series_id: string; name: string; status: string; forecast_next_value?: number; backtest?: { mae?: number | null; rmse?: number | null; directional_accuracy_pct?: number | null; test_observations?: number } }[]; consensus_surprise_model?: { status?: string; reason?: string } };
 };
