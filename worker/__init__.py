@@ -1,0 +1,1 @@
+"""Ghost Capitals Macro Intelligence worker."""
