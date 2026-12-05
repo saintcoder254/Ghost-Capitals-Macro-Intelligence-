@@ -1,26 +1,335 @@
 {
   "schema_version": "0.2",
-  "status": "WAITING_FOR_FRED_API_KEY",
-  "generated_at": null,
+  "status": "LIVE_DATA",
+  "generated_at": "2026-12-05T08:54:23.978170+00:00",
   "timezone": "Africa/Nairobi",
-  "gold_bias": "UNASSESSED",
+  "gold_bias": "MIXED",
   "confidence": null,
   "assessment": {
-    "bias": "UNASSESSED",
-    "score": null,
+    "bias": "MIXED",
+    "score": -1,
     "confidence": null,
-    "reason": "Add FRED_API_KEY to enable the macro observation pipeline.",
-    "method": "No score until required source data is available."
+    "reason": "Rule-based daily change in 10Y real yield, broad USD and 10Y nominal yield.",
+    "inputs": {
+      "DGS10_change": 0.01,
+      "DFII10_change": 0.04,
+      "DTWEXBGS_change": -0.1153
+    },
+    "method": "Uncalibrated directional heuristic. Not a probability, forecast or trade entry."
   },
   "events": [],
   "updates": [],
-  "market_data": [],
-  "source_checks": [],
+  "market_data": [
+    {
+      "series_id": "DGS10",
+      "name": "10Y Treasury yield",
+      "category": "rates",
+      "unit": "percent",
+      "latest": {
+        "date": "2026-12-03",
+        "value": 5.08
+      },
+      "previous": {
+        "date": "2026-12-02",
+        "value": 5.07
+      },
+      "change": 0.01,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "retrieved_at": "2026-12-05T08:54:23.925354+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "DFII10",
+      "name": "10Y TIPS real yield",
+      "category": "real_rates",
+      "unit": "percent",
+      "latest": {
+        "date": "2026-12-03",
+        "value": 2.95
+      },
+      "previous": {
+        "date": "2026-12-02",
+        "value": 2.91
+      },
+      "change": 0.04,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DFII10",
+      "retrieved_at": "2026-12-05T08:54:23.977384+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "DTWEXBGS",
+      "name": "Broad trade-weighted USD index",
+      "category": "usd",
+      "unit": "index",
+      "latest": {
+        "date": "2026-11-27",
+        "value": 123.9881
+      },
+      "previous": {
+        "date": "2026-11-25",
+        "value": 124.1034
+      },
+      "change": -0.1153,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+      "retrieved_at": "2026-12-05T08:54:23.951215+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "DEXUSEU",
+      "name": "USD per EUR",
+      "category": "fx",
+      "unit": "rate",
+      "latest": {
+        "date": "2026-11-23",
+        "value": 1.0894
+      },
+      "previous": {
+        "date": "2026-11-20",
+        "value": 1.0981
+      },
+      "change": -0.0087,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
+      "retrieved_at": "2026-12-05T08:54:23.943650+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "DEXJPUS",
+      "name": "JPY per USD",
+      "category": "fx",
+      "unit": "rate",
+      "latest": {
+        "date": "2026-11-23",
+        "value": 159.28
+      },
+      "previous": {
+        "date": "2026-11-20",
+        "value": 158.76
+      },
+      "change": 0.52,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
+      "retrieved_at": "2026-12-05T08:54:23.954993+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "DCOILWTICO",
+      "name": "WTI crude oil",
+      "category": "energy",
+      "unit": "usd_per_barrel",
+      "latest": {
+        "date": "2026-12-01",
+        "value": 86.72
+      },
+      "previous": {
+        "date": "2026-11-30",
+        "value": 82.77
+      },
+      "change": 3.95,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "retrieved_at": "2026-12-05T08:54:23.900317+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "VIXCLS",
+      "name": "VIX volatility index",
+      "category": "risk",
+      "unit": "index",
+      "latest": {
+        "date": "2026-12-03",
+        "value": 18.46
+      },
+      "previous": {
+        "date": "2026-12-02",
+        "value": 18.38
+      },
+      "change": 0.08,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "retrieved_at": "2026-12-05T08:54:23.941806+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "CPIAUCSL",
+      "name": "CPI index",
+      "category": "inflation",
+      "unit": "index",
+      "latest": {
+        "date": "2026-10-01",
+        "value": 337.476
+      },
+      "previous": {
+        "date": "2026-09-01",
+        "value": 336.298
+      },
+      "change": 1.178,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+      "retrieved_at": "2026-12-05T08:54:23.907767+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "CPILFESL",
+      "name": "Core CPI index",
+      "category": "inflation",
+      "unit": "index",
+      "latest": {
+        "date": "2026-10-01",
+        "value": 339.9
+      },
+      "previous": {
+        "date": "2026-09-01",
+        "value": 338.896
+      },
+      "change": 1.004,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
+      "retrieved_at": "2026-12-05T08:54:23.921137+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "PCEPI",
+      "name": "PCE price index",
+      "category": "inflation",
+      "unit": "index",
+      "latest": {
+        "date": "2026-10-01",
+        "value": 132.703
+      },
+      "previous": {
+        "date": "2026-09-01",
+        "value": 132.283
+      },
+      "change": 0.42,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/PCEPI",
+      "retrieved_at": "2026-12-05T08:54:23.959459+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "PCEPILFE",
+      "name": "Core PCE price index",
+      "category": "inflation",
+      "unit": "index",
+      "latest": {
+        "date": "2026-10-01",
+        "value": 131.312
+      },
+      "previous": {
+        "date": "2026-09-01",
+        "value": 130.929
+      },
+      "change": 0.383,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
+      "retrieved_at": "2026-12-05T08:54:23.960231+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "PAYEMS",
+      "name": "Nonfarm payrolls",
+      "category": "employment",
+      "unit": "thousands",
+      "latest": {
+        "date": "2026-11-01",
+        "value": 159209.0
+      },
+      "previous": {
+        "date": "2026-10-01",
+        "value": 159215.0
+      },
+      "change": -6.0,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
+      "retrieved_at": "2026-12-05T08:54:23.952019+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "UNRATE",
+      "name": "Unemployment rate",
+      "category": "employment",
+      "unit": "percent",
+      "latest": {
+        "date": "2026-11-01",
+        "value": 4.0
+      },
+      "previous": {
+        "date": "2026-10-01",
+        "value": 4.1
+      },
+      "change": -0.1,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/UNRATE",
+      "retrieved_at": "2026-12-05T08:54:23.973739+00:00",
+      "status": "ok"
+    },
+    {
+      "series_id": "FEDFUNDS",
+      "name": "Effective federal funds rate",
+      "category": "policy",
+      "unit": "percent",
+      "latest": {
+        "date": "2026-11-01",
+        "value": 3.88
+      },
+      "previous": {
+        "date": "2026-10-01",
+        "value": 3.88
+      },
+      "change": 0.0,
+      "source": "Federal Reserve Bank of St. Louis FRED",
+      "source_url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+      "retrieved_at": "2026-12-05T08:54:23.935568+00:00",
+      "status": "ok"
+    }
+  ],
+  "source_checks": [
+    {
+      "id": "bls_calendar",
+      "name": "BLS release calendar",
+      "url": "https://www.bls.gov/schedule/news_release/",
+      "http_status": 403,
+      "checked_at": "2026-12-05T08:54:23.540004+00:00",
+      "reachable": false,
+      "note": "Reachability only; this page is not parsed into calendar events."
+    },
+    {
+      "id": "bea_calendar",
+      "name": "BEA release schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "http_status": 200,
+      "checked_at": "2026-12-05T08:54:23.693049+00:00",
+      "reachable": true,
+      "note": "Reachability only; this page is not parsed into calendar events."
+    },
+    {
+      "id": "fed_calendar",
+      "name": "Federal Reserve calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "http_status": 200,
+      "checked_at": "2026-12-05T08:54:23.547218+00:00",
+      "reachable": true,
+      "note": "Reachability only; this page is not parsed into calendar events."
+    },
+    {
+      "id": "treasury",
+      "name": "US Treasury announcements",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "http_status": 200,
+      "checked_at": "2026-12-05T08:54:23.465015+00:00",
+      "reachable": true,
+      "note": "Reachability only; this page is not parsed into calendar events."
+    }
+  ],
   "coverage": {
     "fred_series_requested": 14,
-    "fred_series_received": 0,
+    "fred_series_received": 14,
     "calendar_events_parsed": 0,
     "news_items_ingested": 0
   },
-  "integrity_note": "Calendar and consensus ingestion are not yet implemented. Macro bias is not an entry signal."
+  "integrity_note": "FRED observations provide macro context, not a release calendar or consensus feed. No event forecast, consensus surprise probability, or calibrated confidence is generated. Macro bias is not an entry signal; require HTF liquidity and Trap Model confirmation."
 }
