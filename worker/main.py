@@ -11,6 +11,7 @@ import feedparser
 import httpx
 from dotenv import load_dotenv
 from worker.forecasting import build_baseline_forecasts
+from worker.consensus import build_surprise_diagnostics, load_consensus_archive
 
 load_dotenv()
 OUT = Path(os.getenv("SNAPSHOT_PATH", "data/snapshot.json"))
@@ -188,6 +189,7 @@ async def run() -> dict[str, Any]:
             "news_items_ingested": len(updates),
         },
         "forecasting": build_baseline_forecasts(market_data),
+        "consensus": build_surprise_diagnostics(market_data, load_consensus_archive()),
         "integrity_note": (
             "Calendar dates are sourced from FRED release metadata; event times and consensus are not provided here. "
             "Official RSS headlines are not interpreted as trade signals. No event surprise forecast or calibrated confidence is generated. "
