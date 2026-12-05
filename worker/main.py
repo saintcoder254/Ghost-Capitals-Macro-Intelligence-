@@ -10,6 +10,7 @@ from typing import Any
 import feedparser
 import httpx
 from dotenv import load_dotenv
+from worker.forecasting import build_baseline_forecasts
 
 load_dotenv()
 OUT = Path(os.getenv("SNAPSHOT_PATH", "data/snapshot.json"))
@@ -186,11 +187,7 @@ async def run() -> dict[str, Any]:
             "calendar_events_parsed": len(events),
             "news_items_ingested": len(updates),
         },
-        "forecasting": {
-            "status": "NOT_ENABLED",
-            "reason": "A consensus history and timestamped pre-release forecast archive are required before probabilities can be estimated or calibrated.",
-            "consensus_items": 0, "surprise_probabilities": None, "calibrated_confidence": None,
-        },
+        "forecasting": build_baseline_forecasts(market_data),
         "integrity_note": (
             "Calendar dates are sourced from FRED release metadata; event times and consensus are not provided here. "
             "Official RSS headlines are not interpreted as trade signals. No event surprise forecast or calibrated confidence is generated. "
