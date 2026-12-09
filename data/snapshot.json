@@ -1,7 +1,7 @@
 {
   "schema_version": "0.3",
   "status": "LIVE_DATA",
-  "generated_at": "2026-12-09T05:26:46.938323+00:00",
+  "generated_at": "2026-12-09T20:25:45.775566+00:00",
   "timezone": "Africa/Nairobi",
   "gold_bias": "GOLD_BULLISH",
   "confidence": null,
@@ -22,6 +22,24 @@
   "calendar_error": null,
   "updates": [
     {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
+    {
       "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "source": "Federal Reserve press releases",
@@ -40,19 +58,19 @@
       "verification": "Official publisher feed; headline only, read source before interpreting market impact."
     },
     {
-      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "source": "Federal Reserve press releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
       "classification": "OFFICIAL_SOURCE_UPDATE",
       "verification": "Official publisher feed; headline only, read source before interpreting market impact."
     },
     {
-      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "source": "Federal Reserve press releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
       "classification": "OFFICIAL_SOURCE_UPDATE",
       "verification": "Official publisher feed; headline only, read source before interpreting market impact."
@@ -135,24 +153,6 @@
       "source": "Federal Reserve press releases",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
       "published_at": "Thu, 12 Nov 2026 16:00:00 GMT",
-      "classification": "OFFICIAL_SOURCE_UPDATE",
-      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
-    },
-    {
-      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
-      "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-      "source": "Federal Reserve press releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
-      "published_at": "Mon, 9 Nov 2026 21:00:00 GMT",
-      "classification": "OFFICIAL_SOURCE_UPDATE",
-      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
-    },
-    {
-      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
-      "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
-      "source": "Federal Reserve press releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
-      "published_at": "Thu, 5 Nov 2026 16:00:00 GMT",
       "classification": "OFFICIAL_SOURCE_UPDATE",
       "verification": "Official publisher feed; headline only, read source before interpreting market impact."
     }
@@ -356,7 +356,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "retrieved_at": "2026-12-09T05:26:46.158636+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.602366+00:00",
       "status": "ok"
     },
     {
@@ -557,7 +557,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DFII10",
-      "retrieved_at": "2026-12-09T05:26:46.171295+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.773978+00:00",
       "status": "ok"
     },
     {
@@ -758,7 +758,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-      "retrieved_at": "2026-12-09T05:26:46.462223+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.642717+00:00",
       "status": "ok"
     },
     {
@@ -959,7 +959,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
-      "retrieved_at": "2026-12-09T05:26:46.528079+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.713596+00:00",
       "status": "ok"
     },
     {
@@ -1160,7 +1160,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-      "retrieved_at": "2026-12-09T05:26:46.937024+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.738589+00:00",
       "status": "ok"
     },
     {
@@ -1169,35 +1169,15 @@
       "category": "energy",
       "unit": "usd_per_barrel",
       "latest": {
-        "date": "2026-12-01",
-        "value": 86.72
+        "date": "2026-12-08",
+        "value": 84.21
       },
       "previous": {
-        "date": "2026-11-30",
-        "value": 82.77
+        "date": "2026-12-07",
+        "value": 83.58
       },
-      "change": 3.95,
+      "change": 0.63,
       "history": [
-        {
-          "date": "2026-09-25",
-          "value": 85.23
-        },
-        {
-          "date": "2026-09-28",
-          "value": 99.37
-        },
-        {
-          "date": "2026-09-29",
-          "value": 96.16
-        },
-        {
-          "date": "2026-09-30",
-          "value": 97.18
-        },
-        {
-          "date": "2026-10-01",
-          "value": 99.77
-        },
         {
           "date": "2026-10-02",
           "value": 97.89
@@ -1365,11 +1345,31 @@
         {
           "date": "2026-12-01",
           "value": 86.72
+        },
+        {
+          "date": "2026-12-02",
+          "value": 87.39
+        },
+        {
+          "date": "2026-12-03",
+          "value": 84.71
+        },
+        {
+          "date": "2026-12-04",
+          "value": 85.15
+        },
+        {
+          "date": "2026-12-07",
+          "value": 83.58
+        },
+        {
+          "date": "2026-12-08",
+          "value": 84.21
         }
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "retrieved_at": "2026-12-09T05:26:46.455476+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.704955+00:00",
       "status": "ok"
     },
     {
@@ -1378,19 +1378,15 @@
       "category": "risk",
       "unit": "index",
       "latest": {
+        "date": "2026-12-08",
+        "value": 21.83
+      },
+      "previous": {
         "date": "2026-12-07",
         "value": 23.26
       },
-      "previous": {
-        "date": "2026-12-04",
-        "value": 21.67
-      },
-      "change": 1.59,
+      "change": -1.43,
       "history": [
-        {
-          "date": "2026-10-01",
-          "value": 16.39
-        },
         {
           "date": "2026-10-02",
           "value": 15.31
@@ -1578,11 +1574,15 @@
         {
           "date": "2026-12-07",
           "value": 23.26
+        },
+        {
+          "date": "2026-12-08",
+          "value": 21.83
         }
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "retrieved_at": "2026-12-09T05:26:46.172217+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.628138+00:00",
       "status": "ok"
     },
     {
@@ -1791,7 +1791,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-      "retrieved_at": "2026-12-09T05:26:46.134400+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.717002+00:00",
       "status": "ok"
     },
     {
@@ -2000,7 +2000,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
-      "retrieved_at": "2026-12-09T05:26:46.465084+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.660097+00:00",
       "status": "ok"
     },
     {
@@ -2213,7 +2213,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PCEPI",
-      "retrieved_at": "2026-12-09T05:26:46.161575+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.670342+00:00",
       "status": "ok"
     },
     {
@@ -2426,7 +2426,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
-      "retrieved_at": "2026-12-09T05:26:46.688547+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.759597+00:00",
       "status": "ok"
     },
     {
@@ -2639,7 +2639,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
-      "retrieved_at": "2026-12-09T05:26:46.330154+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.673962+00:00",
       "status": "ok"
     },
     {
@@ -2848,7 +2848,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/UNRATE",
-      "retrieved_at": "2026-12-09T05:26:46.380703+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.734700+00:00",
       "status": "ok"
     },
     {
@@ -3061,7 +3061,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-      "retrieved_at": "2026-12-09T05:26:46.286737+00:00",
+      "retrieved_at": "2026-12-09T20:25:45.724085+00:00",
       "status": "ok"
     }
   ],
@@ -3071,7 +3071,7 @@
       "name": "BLS release calendar",
       "url": "https://www.bls.gov/schedule/news_release/",
       "http_status": 403,
-      "checked_at": "2026-12-09T05:26:42.942911+00:00",
+      "checked_at": "2026-12-09T20:25:44.664958+00:00",
       "reachable": false,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     },
@@ -3080,7 +3080,7 @@
       "name": "BEA release schedule",
       "url": "https://www.bea.gov/news/schedule",
       "http_status": 200,
-      "checked_at": "2026-12-09T05:26:42.922494+00:00",
+      "checked_at": "2026-12-09T20:25:44.765494+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     },
@@ -3089,7 +3089,7 @@
       "name": "Federal Reserve calendar",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "http_status": 200,
-      "checked_at": "2026-12-09T05:26:42.922703+00:00",
+      "checked_at": "2026-12-09T20:25:44.593312+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     },
@@ -3098,7 +3098,7 @@
       "name": "US Treasury announcements",
       "url": "https://home.treasury.gov/news/press-releases",
       "http_status": 200,
-      "checked_at": "2026-12-09T05:26:42.968894+00:00",
+      "checked_at": "2026-12-09T20:25:44.563415+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     }
@@ -3108,6 +3108,24 @@
       "feed": "fed_press",
       "status": "ok",
       "items": [
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "title": "Federal Reserve issues FOMC statement",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+          "published_at": "Wed, 9 Dec 2026 19:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
         {
           "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
           "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -3127,19 +3145,19 @@
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         },
         {
-          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-          "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+          "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
           "source": "Federal Reserve press releases",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
           "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
           "classification": "OFFICIAL_SOURCE_UPDATE",
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         },
         {
-          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-          "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+          "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
           "source": "Federal Reserve press releases",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
           "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
           "classification": "OFFICIAL_SOURCE_UPDATE",
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
@@ -3224,34 +3242,16 @@
           "published_at": "Thu, 12 Nov 2026 16:00:00 GMT",
           "classification": "OFFICIAL_SOURCE_UPDATE",
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
-        },
-        {
-          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
-          "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-          "source": "Federal Reserve press releases",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
-          "published_at": "Mon, 9 Nov 2026 21:00:00 GMT",
-          "classification": "OFFICIAL_SOURCE_UPDATE",
-          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
-        },
-        {
-          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
-          "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
-          "source": "Federal Reserve press releases",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
-          "published_at": "Thu, 5 Nov 2026 16:00:00 GMT",
-          "classification": "OFFICIAL_SOURCE_UPDATE",
-          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         }
       ],
-      "retrieved_at": "2026-12-09T05:26:42.920098+00:00"
+      "retrieved_at": "2026-12-09T20:25:44.561412+00:00"
     },
     {
       "feed": "bls_news",
       "status": "error",
       "items": [],
       "error": "Client error '403 Forbidden' for url 'https://www.bls.gov/feed/bls_latest.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-      "retrieved_at": "2026-12-09T05:26:42.953484+00:00"
+      "retrieved_at": "2026-12-09T20:25:44.633877+00:00"
     }
   ],
   "coverage": {
