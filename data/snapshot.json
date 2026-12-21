@@ -1,26 +1,30 @@
 {
   "schema_version": "0.3",
   "status": "LIVE_DATA",
-  "generated_at": "2026-12-21T16:45:24.591540+00:00",
+  "generated_at": "2026-12-21T23:30:12.333667+00:00",
   "timezone": "Africa/Nairobi",
-  "gold_bias": "MIXED",
+  "gold_bias": "UNASSESSED",
   "confidence": null,
   "assessment": {
-    "bias": "MIXED",
-    "score": -1,
+    "bias": "UNASSESSED",
+    "score": null,
     "confidence": null,
-    "reason": "Rule-based daily change in 10Y real yield, broad USD and 10Y nominal yield.",
-    "inputs": {
-      "DGS10_change": 0.09,
-      "DFII10_change": 0.05,
-      "DTWEXBGS_change": -0.043
-    },
-    "method": "Uncalibrated directional heuristic. Not a probability, forecast or trade entry."
+    "reason": "Insufficient current rate, real-yield and USD observations.",
+    "method": "No directional score without all three core series."
   },
   "events": [],
   "calendar_status": "ok",
   "calendar_error": null,
   "updates": [
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "published_at": "Mon, 21 Dec 2026 21:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
     {
       "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -103,19 +107,19 @@
       "verification": "Official publisher feed; headline only, read source before interpreting market impact."
     },
     {
-      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "source": "Federal Reserve press releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
       "classification": "OFFICIAL_SOURCE_UPDATE",
       "verification": "Official publisher feed; headline only, read source before interpreting market impact."
     },
     {
-      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "source": "Federal Reserve press releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
       "classification": "OFFICIAL_SOURCE_UPDATE",
       "verification": "Official publisher feed; headline only, read source before interpreting market impact."
@@ -148,15 +152,6 @@
       "verification": "Official publisher feed; headline only, read source before interpreting market impact."
     },
     {
-      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-      "source": "Federal Reserve press releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-      "published_at": "Thu, 19 Nov 2026 16:00:00 GMT",
-      "classification": "OFFICIAL_SOURCE_UPDATE",
-      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
-    },
-    {
       "id": "bls_news-https://www.bls.gov/bls/",
       "title": "Major Economic Indicators Latest Numbers",
       "source": "BLS latest releases",
@@ -173,19 +168,15 @@
       "category": "rates",
       "unit": "percent",
       "latest": {
+        "date": "2026-12-18",
+        "value": 4.98
+      },
+      "previous": {
         "date": "2026-12-17",
         "value": 4.99
       },
-      "previous": {
-        "date": "2026-12-16",
-        "value": 4.9
-      },
-      "change": 0.09,
+      "change": -0.01,
       "history": [
-        {
-          "date": "2026-10-13",
-          "value": 5.21
-        },
         {
           "date": "2026-10-14",
           "value": 5.19
@@ -365,11 +356,15 @@
         {
           "date": "2026-12-17",
           "value": 4.99
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.98
         }
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "retrieved_at": "2026-12-21T16:45:24.533847+00:00",
+      "retrieved_at": "2026-12-21T23:30:07.618454+00:00",
       "status": "ok"
     },
     {
@@ -377,205 +372,11 @@
       "name": "10Y TIPS real yield",
       "category": "real_rates",
       "unit": "percent",
-      "latest": {
-        "date": "2026-12-17",
-        "value": 2.86
-      },
-      "previous": {
-        "date": "2026-12-16",
-        "value": 2.81
-      },
-      "change": 0.05,
-      "history": [
-        {
-          "date": "2026-10-13",
-          "value": 2.88
-        },
-        {
-          "date": "2026-10-14",
-          "value": 2.84
-        },
-        {
-          "date": "2026-10-15",
-          "value": 2.78
-        },
-        {
-          "date": "2026-10-16",
-          "value": 2.74
-        },
-        {
-          "date": "2026-10-19",
-          "value": 2.8
-        },
-        {
-          "date": "2026-10-20",
-          "value": 2.77
-        },
-        {
-          "date": "2026-10-21",
-          "value": 2.76
-        },
-        {
-          "date": "2026-10-22",
-          "value": 2.64
-        },
-        {
-          "date": "2026-10-23",
-          "value": 2.66
-        },
-        {
-          "date": "2026-10-26",
-          "value": 2.66
-        },
-        {
-          "date": "2026-10-27",
-          "value": 2.64
-        },
-        {
-          "date": "2026-10-28",
-          "value": 2.67
-        },
-        {
-          "date": "2026-10-29",
-          "value": 2.63
-        },
-        {
-          "date": "2026-10-30",
-          "value": 2.6
-        },
-        {
-          "date": "2026-11-02",
-          "value": 2.62
-        },
-        {
-          "date": "2026-11-03",
-          "value": 2.65
-        },
-        {
-          "date": "2026-11-04",
-          "value": 2.64
-        },
-        {
-          "date": "2026-11-05",
-          "value": 2.6
-        },
-        {
-          "date": "2026-11-06",
-          "value": 2.63
-        },
-        {
-          "date": "2026-11-09",
-          "value": 2.66
-        },
-        {
-          "date": "2026-11-10",
-          "value": 2.78
-        },
-        {
-          "date": "2026-11-12",
-          "value": 2.86
-        },
-        {
-          "date": "2026-11-13",
-          "value": 2.91
-        },
-        {
-          "date": "2026-11-16",
-          "value": 2.92
-        },
-        {
-          "date": "2026-11-17",
-          "value": 2.89
-        },
-        {
-          "date": "2026-11-18",
-          "value": 2.88
-        },
-        {
-          "date": "2026-11-19",
-          "value": 2.88
-        },
-        {
-          "date": "2026-11-20",
-          "value": 2.77
-        },
-        {
-          "date": "2026-11-23",
-          "value": 2.79
-        },
-        {
-          "date": "2026-11-24",
-          "value": 2.79
-        },
-        {
-          "date": "2026-11-25",
-          "value": 2.73
-        },
-        {
-          "date": "2026-11-27",
-          "value": 2.79
-        },
-        {
-          "date": "2026-11-30",
-          "value": 2.78
-        },
-        {
-          "date": "2026-12-01",
-          "value": 2.88
-        },
-        {
-          "date": "2026-12-02",
-          "value": 2.91
-        },
-        {
-          "date": "2026-12-03",
-          "value": 2.95
-        },
-        {
-          "date": "2026-12-04",
-          "value": 2.9
-        },
-        {
-          "date": "2026-12-07",
-          "value": 2.89
-        },
-        {
-          "date": "2026-12-08",
-          "value": 2.88
-        },
-        {
-          "date": "2026-12-09",
-          "value": 2.81
-        },
-        {
-          "date": "2026-12-10",
-          "value": 2.8
-        },
-        {
-          "date": "2026-12-11",
-          "value": 2.79
-        },
-        {
-          "date": "2026-12-14",
-          "value": 2.78
-        },
-        {
-          "date": "2026-12-15",
-          "value": 2.77
-        },
-        {
-          "date": "2026-12-16",
-          "value": 2.81
-        },
-        {
-          "date": "2026-12-17",
-          "value": 2.86
-        }
-      ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DFII10",
-      "retrieved_at": "2026-12-21T16:45:24.491187+00:00",
-      "status": "ok"
+      "retrieved_at": "2026-12-21T23:30:11.994763+00:00",
+      "status": "error",
+      "error": "Server error '500 Internal Server Error' for url 'https://api.stlouisfed.org/fred/series/observations?series_id=DFII10&api_key=010371d03ed953c5f628871dc404aada&file_type=json&sort_order=desc&limit=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
     },
     {
       "series_id": "DTWEXBGS",
@@ -583,31 +384,15 @@
       "category": "usd",
       "unit": "index",
       "latest": {
-        "date": "2026-12-11",
-        "value": 125.1602
+        "date": "2026-12-18",
+        "value": 125.8799
       },
       "previous": {
-        "date": "2026-12-10",
-        "value": 125.2032
+        "date": "2026-12-17",
+        "value": 125.7824
       },
-      "change": -0.043,
+      "change": 0.0975,
       "history": [
-        {
-          "date": "2026-10-07",
-          "value": 121.2558
-        },
-        {
-          "date": "2026-10-08",
-          "value": 121.4469
-        },
-        {
-          "date": "2026-10-09",
-          "value": 121.6023
-        },
-        {
-          "date": "2026-10-13",
-          "value": 121.4433
-        },
         {
           "date": "2026-10-14",
           "value": 122.0037
@@ -771,11 +556,31 @@
         {
           "date": "2026-12-11",
           "value": 125.1602
+        },
+        {
+          "date": "2026-12-14",
+          "value": 125.5745
+        },
+        {
+          "date": "2026-12-15",
+          "value": 125.573
+        },
+        {
+          "date": "2026-12-16",
+          "value": 126.1337
+        },
+        {
+          "date": "2026-12-17",
+          "value": 125.7824
+        },
+        {
+          "date": "2026-12-18",
+          "value": 125.8799
         }
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-      "retrieved_at": "2026-12-21T16:45:24.553422+00:00",
+      "retrieved_at": "2026-12-21T23:30:07.788728+00:00",
       "status": "ok"
     },
     {
@@ -783,201 +588,11 @@
       "name": "USD per EUR",
       "category": "fx",
       "unit": "rate",
-      "latest": {
-        "date": "2026-12-11",
-        "value": 1.079
-      },
-      "previous": {
-        "date": "2026-12-10",
-        "value": 1.0805
-      },
-      "change": -0.0015,
-      "history": [
-        {
-          "date": "2026-10-07",
-          "value": 1.1187
-        },
-        {
-          "date": "2026-10-08",
-          "value": 1.1192
-        },
-        {
-          "date": "2026-10-09",
-          "value": 1.1193
-        },
-        {
-          "date": "2026-10-13",
-          "value": 1.1196
-        },
-        {
-          "date": "2026-10-14",
-          "value": 1.1123
-        },
-        {
-          "date": "2026-10-15",
-          "value": 1.1204
-        },
-        {
-          "date": "2026-10-16",
-          "value": 1.1231
-        },
-        {
-          "date": "2026-10-19",
-          "value": 1.1209
-        },
-        {
-          "date": "2026-10-20",
-          "value": 1.1232
-        },
-        {
-          "date": "2026-10-21",
-          "value": 1.1219
-        },
-        {
-          "date": "2026-10-22",
-          "value": 1.1212
-        },
-        {
-          "date": "2026-10-23",
-          "value": 1.1199
-        },
-        {
-          "date": "2026-10-26",
-          "value": 1.1178
-        },
-        {
-          "date": "2026-10-27",
-          "value": 1.1144
-        },
-        {
-          "date": "2026-10-28",
-          "value": 1.114
-        },
-        {
-          "date": "2026-10-29",
-          "value": 1.1165
-        },
-        {
-          "date": "2026-10-30",
-          "value": 1.1163
-        },
-        {
-          "date": "2026-11-02",
-          "value": 1.1204
-        },
-        {
-          "date": "2026-11-03",
-          "value": 1.1192
-        },
-        {
-          "date": "2026-11-04",
-          "value": 1.1217
-        },
-        {
-          "date": "2026-11-05",
-          "value": 1.1235
-        },
-        {
-          "date": "2026-11-06",
-          "value": 1.1154
-        },
-        {
-          "date": "2026-11-09",
-          "value": 1.1204
-        },
-        {
-          "date": "2026-11-10",
-          "value": 1.1153
-        },
-        {
-          "date": "2026-11-12",
-          "value": 1.1056
-        },
-        {
-          "date": "2026-11-13",
-          "value": 1.1034
-        },
-        {
-          "date": "2026-11-16",
-          "value": 1.1004
-        },
-        {
-          "date": "2026-11-17",
-          "value": 1.1016
-        },
-        {
-          "date": "2026-11-18",
-          "value": 1.0968
-        },
-        {
-          "date": "2026-11-19",
-          "value": 1.0981
-        },
-        {
-          "date": "2026-11-20",
-          "value": 1.0981
-        },
-        {
-          "date": "2026-11-23",
-          "value": 1.0894
-        },
-        {
-          "date": "2026-11-24",
-          "value": 1.0968
-        },
-        {
-          "date": "2026-11-25",
-          "value": 1.0979
-        },
-        {
-          "date": "2026-11-27",
-          "value": 1.0939
-        },
-        {
-          "date": "2026-11-30",
-          "value": 1.0868
-        },
-        {
-          "date": "2026-12-01",
-          "value": 1.0862
-        },
-        {
-          "date": "2026-12-02",
-          "value": 1.0835
-        },
-        {
-          "date": "2026-12-03",
-          "value": 1.0819
-        },
-        {
-          "date": "2026-12-04",
-          "value": 1.0841
-        },
-        {
-          "date": "2026-12-07",
-          "value": 1.0867
-        },
-        {
-          "date": "2026-12-08",
-          "value": 1.0868
-        },
-        {
-          "date": "2026-12-09",
-          "value": 1.0874
-        },
-        {
-          "date": "2026-12-10",
-          "value": 1.0805
-        },
-        {
-          "date": "2026-12-11",
-          "value": 1.079
-        }
-      ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
-      "retrieved_at": "2026-12-21T16:45:24.564838+00:00",
-      "status": "ok"
+      "retrieved_at": "2026-12-21T23:30:09.080886+00:00",
+      "status": "error",
+      "error": "Server error '500 Internal Server Error' for url 'https://api.stlouisfed.org/fred/series/observations?series_id=DEXUSEU&api_key=010371d03ed953c5f628871dc404aada&file_type=json&sort_order=desc&limit=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
     },
     {
       "series_id": "DEXJPUS",
@@ -985,31 +600,15 @@
       "category": "fx",
       "unit": "rate",
       "latest": {
-        "date": "2026-12-11",
-        "value": 161.33
+        "date": "2026-12-18",
+        "value": 161.67
       },
       "previous": {
-        "date": "2026-12-10",
-        "value": 161.46
+        "date": "2026-12-17",
+        "value": 161.64
       },
-      "change": -0.13,
+      "change": 0.03,
       "history": [
-        {
-          "date": "2026-10-07",
-          "value": 158.11
-        },
-        {
-          "date": "2026-10-08",
-          "value": 158.33
-        },
-        {
-          "date": "2026-10-09",
-          "value": 158.34
-        },
-        {
-          "date": "2026-10-13",
-          "value": 158.36
-        },
         {
           "date": "2026-10-14",
           "value": 158.84
@@ -1173,11 +772,31 @@
         {
           "date": "2026-12-11",
           "value": 161.33
+        },
+        {
+          "date": "2026-12-14",
+          "value": 161.79
+        },
+        {
+          "date": "2026-12-15",
+          "value": 161.93
+        },
+        {
+          "date": "2026-12-16",
+          "value": 162.17
+        },
+        {
+          "date": "2026-12-17",
+          "value": 161.64
+        },
+        {
+          "date": "2026-12-18",
+          "value": 161.67
         }
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-      "retrieved_at": "2026-12-21T16:45:24.580554+00:00",
+      "retrieved_at": "2026-12-21T23:30:07.764888+00:00",
       "status": "ok"
     },
     {
@@ -1185,209 +804,11 @@
       "name": "WTI crude oil",
       "category": "energy",
       "unit": "usd_per_barrel",
-      "latest": {
-        "date": "2026-12-15",
-        "value": 77.73
-      },
-      "previous": {
-        "date": "2026-12-14",
-        "value": 79.19
-      },
-      "change": -1.46,
-      "history": [
-        {
-          "date": "2026-10-09",
-          "value": 98.73
-        },
-        {
-          "date": "2026-10-12",
-          "value": 94.99
-        },
-        {
-          "date": "2026-10-13",
-          "value": 95.39
-        },
-        {
-          "date": "2026-10-14",
-          "value": 96.34
-        },
-        {
-          "date": "2026-10-15",
-          "value": 104.71
-        },
-        {
-          "date": "2026-10-16",
-          "value": 108.21
-        },
-        {
-          "date": "2026-10-19",
-          "value": 110.01
-        },
-        {
-          "date": "2026-10-20",
-          "value": 107.89
-        },
-        {
-          "date": "2026-10-21",
-          "value": 103.95
-        },
-        {
-          "date": "2026-10-22",
-          "value": 104.27
-        },
-        {
-          "date": "2026-10-23",
-          "value": 109.72
-        },
-        {
-          "date": "2026-10-26",
-          "value": 105.25
-        },
-        {
-          "date": "2026-10-27",
-          "value": 103.37
-        },
-        {
-          "date": "2026-10-28",
-          "value": 106.25
-        },
-        {
-          "date": "2026-10-29",
-          "value": 105.51
-        },
-        {
-          "date": "2026-10-30",
-          "value": 107.56
-        },
-        {
-          "date": "2026-11-02",
-          "value": 100.06
-        },
-        {
-          "date": "2026-11-03",
-          "value": 99.64
-        },
-        {
-          "date": "2026-11-04",
-          "value": 91.73
-        },
-        {
-          "date": "2026-11-05",
-          "value": 94.05
-        },
-        {
-          "date": "2026-11-06",
-          "value": 94.37
-        },
-        {
-          "date": "2026-11-09",
-          "value": 90.4
-        },
-        {
-          "date": "2026-11-10",
-          "value": 89.62
-        },
-        {
-          "date": "2026-11-11",
-          "value": 89.62
-        },
-        {
-          "date": "2026-11-12",
-          "value": 92.3
-        },
-        {
-          "date": "2026-11-13",
-          "value": 91.96
-        },
-        {
-          "date": "2026-11-16",
-          "value": 89.24
-        },
-        {
-          "date": "2026-11-17",
-          "value": 89.53
-        },
-        {
-          "date": "2026-11-18",
-          "value": 86.81
-        },
-        {
-          "date": "2026-11-19",
-          "value": 86.78
-        },
-        {
-          "date": "2026-11-20",
-          "value": 87.59
-        },
-        {
-          "date": "2026-11-23",
-          "value": 81.42
-        },
-        {
-          "date": "2026-11-24",
-          "value": 82.24
-        },
-        {
-          "date": "2026-11-25",
-          "value": 84.02
-        },
-        {
-          "date": "2026-11-27",
-          "value": 83.44
-        },
-        {
-          "date": "2026-11-30",
-          "value": 82.77
-        },
-        {
-          "date": "2026-12-01",
-          "value": 86.72
-        },
-        {
-          "date": "2026-12-02",
-          "value": 87.39
-        },
-        {
-          "date": "2026-12-03",
-          "value": 84.71
-        },
-        {
-          "date": "2026-12-04",
-          "value": 85.15
-        },
-        {
-          "date": "2026-12-07",
-          "value": 83.58
-        },
-        {
-          "date": "2026-12-08",
-          "value": 84.21
-        },
-        {
-          "date": "2026-12-09",
-          "value": 83.93
-        },
-        {
-          "date": "2026-12-10",
-          "value": 83.75
-        },
-        {
-          "date": "2026-12-11",
-          "value": 79.0
-        },
-        {
-          "date": "2026-12-14",
-          "value": 79.19
-        },
-        {
-          "date": "2026-12-15",
-          "value": 77.73
-        }
-      ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "retrieved_at": "2026-12-21T16:45:24.520748+00:00",
-      "status": "ok"
+      "retrieved_at": "2026-12-21T23:30:09.733069+00:00",
+      "status": "error",
+      "error": "Server error '500 Internal Server Error' for url 'https://api.stlouisfed.org/fred/series/observations?series_id=DCOILWTICO&api_key=010371d03ed953c5f628871dc404aada&file_type=json&sort_order=desc&limit=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
     },
     {
       "series_id": "VIXCLS",
@@ -1599,7 +1020,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "retrieved_at": "2026-12-21T16:45:24.568521+00:00",
+      "retrieved_at": "2026-12-21T23:30:08.948930+00:00",
       "status": "ok"
     },
     {
@@ -1808,7 +1229,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-      "retrieved_at": "2026-12-21T16:45:24.547096+00:00",
+      "retrieved_at": "2026-12-21T23:30:09.579404+00:00",
       "status": "ok"
     },
     {
@@ -1816,209 +1237,11 @@
       "name": "Core CPI index",
       "category": "inflation",
       "unit": "index",
-      "latest": {
-        "date": "2026-11-01",
-        "value": 340.732
-      },
-      "previous": {
-        "date": "2026-10-01",
-        "value": 339.9
-      },
-      "change": 0.832,
-      "history": [
-        {
-          "date": "2022-12-01",
-          "value": 301.394
-        },
-        {
-          "date": "2023-01-01",
-          "value": 302.642
-        },
-        {
-          "date": "2023-02-01",
-          "value": 304.123
-        },
-        {
-          "date": "2023-03-01",
-          "value": 305.147
-        },
-        {
-          "date": "2023-04-01",
-          "value": 306.534
-        },
-        {
-          "date": "2023-05-01",
-          "value": 307.652
-        },
-        {
-          "date": "2023-06-01",
-          "value": 308.322
-        },
-        {
-          "date": "2023-07-01",
-          "value": 308.96
-        },
-        {
-          "date": "2023-08-01",
-          "value": 309.58
-        },
-        {
-          "date": "2023-09-01",
-          "value": 310.539
-        },
-        {
-          "date": "2023-10-01",
-          "value": 311.457
-        },
-        {
-          "date": "2023-11-01",
-          "value": 312.392
-        },
-        {
-          "date": "2023-12-01",
-          "value": 313.195
-        },
-        {
-          "date": "2024-01-01",
-          "value": 314.319
-        },
-        {
-          "date": "2024-02-01",
-          "value": 315.564
-        },
-        {
-          "date": "2024-03-01",
-          "value": 316.792
-        },
-        {
-          "date": "2024-04-01",
-          "value": 317.649
-        },
-        {
-          "date": "2024-05-01",
-          "value": 318.095
-        },
-        {
-          "date": "2024-06-01",
-          "value": 318.39
-        },
-        {
-          "date": "2024-07-01",
-          "value": 318.94
-        },
-        {
-          "date": "2024-08-01",
-          "value": 319.75
-        },
-        {
-          "date": "2024-09-01",
-          "value": 320.732
-        },
-        {
-          "date": "2024-10-01",
-          "value": 321.731
-        },
-        {
-          "date": "2024-11-01",
-          "value": 322.657
-        },
-        {
-          "date": "2024-12-01",
-          "value": 323.259
-        },
-        {
-          "date": "2025-01-01",
-          "value": 324.638
-        },
-        {
-          "date": "2025-02-01",
-          "value": 325.465
-        },
-        {
-          "date": "2025-03-01",
-          "value": 325.69
-        },
-        {
-          "date": "2025-04-01",
-          "value": 326.467
-        },
-        {
-          "date": "2025-05-01",
-          "value": 326.893
-        },
-        {
-          "date": "2025-06-01",
-          "value": 327.658
-        },
-        {
-          "date": "2025-07-01",
-          "value": 328.682
-        },
-        {
-          "date": "2025-08-01",
-          "value": 329.7
-        },
-        {
-          "date": "2025-09-01",
-          "value": 330.418
-        },
-        {
-          "date": "2025-11-01",
-          "value": 331.043
-        },
-        {
-          "date": "2025-12-01",
-          "value": 331.814
-        },
-        {
-          "date": "2026-01-01",
-          "value": 332.793
-        },
-        {
-          "date": "2026-02-01",
-          "value": 333.512
-        },
-        {
-          "date": "2026-03-01",
-          "value": 334.165
-        },
-        {
-          "date": "2026-04-01",
-          "value": 335.423
-        },
-        {
-          "date": "2026-05-01",
-          "value": 336.121
-        },
-        {
-          "date": "2026-06-01",
-          "value": 336.065
-        },
-        {
-          "date": "2026-07-01",
-          "value": 336.789
-        },
-        {
-          "date": "2026-08-01",
-          "value": 337.765
-        },
-        {
-          "date": "2026-09-01",
-          "value": 338.896
-        },
-        {
-          "date": "2026-10-01",
-          "value": 339.9
-        },
-        {
-          "date": "2026-11-01",
-          "value": 340.732
-        }
-      ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
-      "retrieved_at": "2026-12-21T16:45:24.468560+00:00",
-      "status": "ok"
+      "retrieved_at": "2026-12-21T23:30:10.657771+00:00",
+      "status": "error",
+      "error": "Server error '500 Internal Server Error' for url 'https://api.stlouisfed.org/fred/series/observations?series_id=CPILFESL&api_key=010371d03ed953c5f628871dc404aada&file_type=json&sort_order=desc&limit=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
     },
     {
       "series_id": "PCEPI",
@@ -2230,7 +1453,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PCEPI",
-      "retrieved_at": "2026-12-21T16:45:24.552725+00:00",
+      "retrieved_at": "2026-12-21T23:30:08.300063+00:00",
       "status": "ok"
     },
     {
@@ -2443,7 +1666,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
-      "retrieved_at": "2026-12-21T16:45:24.585962+00:00",
+      "retrieved_at": "2026-12-21T23:30:09.376354+00:00",
       "status": "ok"
     },
     {
@@ -2451,635 +1674,33 @@
       "name": "Nonfarm payrolls",
       "category": "employment",
       "unit": "thousands",
-      "latest": {
-        "date": "2026-11-01",
-        "value": 159209.0
-      },
-      "previous": {
-        "date": "2026-10-01",
-        "value": 159215.0
-      },
-      "change": -6.0,
-      "history": [
-        {
-          "date": "2022-12-01",
-          "value": 154342.0
-        },
-        {
-          "date": "2023-01-01",
-          "value": 154776.0
-        },
-        {
-          "date": "2023-02-01",
-          "value": 155066.0
-        },
-        {
-          "date": "2023-03-01",
-          "value": 155134.0
-        },
-        {
-          "date": "2023-04-01",
-          "value": 155375.0
-        },
-        {
-          "date": "2023-05-01",
-          "value": 155655.0
-        },
-        {
-          "date": "2023-06-01",
-          "value": 155880.0
-        },
-        {
-          "date": "2023-07-01",
-          "value": 156043.0
-        },
-        {
-          "date": "2023-08-01",
-          "value": 156261.0
-        },
-        {
-          "date": "2023-09-01",
-          "value": 156417.0
-        },
-        {
-          "date": "2023-10-01",
-          "value": 156576.0
-        },
-        {
-          "date": "2023-11-01",
-          "value": 156703.0
-        },
-        {
-          "date": "2023-12-01",
-          "value": 156857.0
-        },
-        {
-          "date": "2024-01-01",
-          "value": 157032.0
-        },
-        {
-          "date": "2024-02-01",
-          "value": 157238.0
-        },
-        {
-          "date": "2024-03-01",
-          "value": 157466.0
-        },
-        {
-          "date": "2024-04-01",
-          "value": 157530.0
-        },
-        {
-          "date": "2024-05-01",
-          "value": 157608.0
-        },
-        {
-          "date": "2024-06-01",
-          "value": 157695.0
-        },
-        {
-          "date": "2024-07-01",
-          "value": 157748.0
-        },
-        {
-          "date": "2024-08-01",
-          "value": 157757.0
-        },
-        {
-          "date": "2024-09-01",
-          "value": 157912.0
-        },
-        {
-          "date": "2024-10-01",
-          "value": 157945.0
-        },
-        {
-          "date": "2024-11-01",
-          "value": 158079.0
-        },
-        {
-          "date": "2024-12-01",
-          "value": 158316.0
-        },
-        {
-          "date": "2025-01-01",
-          "value": 158268.0
-        },
-        {
-          "date": "2025-02-01",
-          "value": 158310.0
-        },
-        {
-          "date": "2025-03-01",
-          "value": 158377.0
-        },
-        {
-          "date": "2025-04-01",
-          "value": 158485.0
-        },
-        {
-          "date": "2025-05-01",
-          "value": 158498.0
-        },
-        {
-          "date": "2025-06-01",
-          "value": 158478.0
-        },
-        {
-          "date": "2025-07-01",
-          "value": 158542.0
-        },
-        {
-          "date": "2025-08-01",
-          "value": 158472.0
-        },
-        {
-          "date": "2025-09-01",
-          "value": 158548.0
-        },
-        {
-          "date": "2025-10-01",
-          "value": 158408.0
-        },
-        {
-          "date": "2025-11-01",
-          "value": 158449.0
-        },
-        {
-          "date": "2025-12-01",
-          "value": 158432.0
-        },
-        {
-          "date": "2026-01-01",
-          "value": 158592.0
-        },
-        {
-          "date": "2026-02-01",
-          "value": 158436.0
-        },
-        {
-          "date": "2026-03-01",
-          "value": 158650.0
-        },
-        {
-          "date": "2026-04-01",
-          "value": 158798.0
-        },
-        {
-          "date": "2026-05-01",
-          "value": 158861.0
-        },
-        {
-          "date": "2026-06-01",
-          "value": 158892.0
-        },
-        {
-          "date": "2026-07-01",
-          "value": 158882.0
-        },
-        {
-          "date": "2026-08-01",
-          "value": 159068.0
-        },
-        {
-          "date": "2026-09-01",
-          "value": 159071.0
-        },
-        {
-          "date": "2026-10-01",
-          "value": 159215.0
-        },
-        {
-          "date": "2026-11-01",
-          "value": 159209.0
-        }
-      ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
-      "retrieved_at": "2026-12-21T16:45:24.590517+00:00",
-      "status": "ok"
+      "retrieved_at": "2026-12-21T23:30:10.803702+00:00",
+      "status": "error",
+      "error": "Server error '500 Internal Server Error' for url 'https://api.stlouisfed.org/fred/series/observations?series_id=PAYEMS&api_key=010371d03ed953c5f628871dc404aada&file_type=json&sort_order=desc&limit=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
     },
     {
       "series_id": "UNRATE",
       "name": "Unemployment rate",
       "category": "employment",
       "unit": "percent",
-      "latest": {
-        "date": "2026-11-01",
-        "value": 4.0
-      },
-      "previous": {
-        "date": "2026-10-01",
-        "value": 4.1
-      },
-      "change": -0.1,
-      "history": [
-        {
-          "date": "2022-12-01",
-          "value": 3.5
-        },
-        {
-          "date": "2023-01-01",
-          "value": 3.5
-        },
-        {
-          "date": "2023-02-01",
-          "value": 3.6
-        },
-        {
-          "date": "2023-03-01",
-          "value": 3.5
-        },
-        {
-          "date": "2023-04-01",
-          "value": 3.4
-        },
-        {
-          "date": "2023-05-01",
-          "value": 3.6
-        },
-        {
-          "date": "2023-06-01",
-          "value": 3.6
-        },
-        {
-          "date": "2023-07-01",
-          "value": 3.5
-        },
-        {
-          "date": "2023-08-01",
-          "value": 3.7
-        },
-        {
-          "date": "2023-09-01",
-          "value": 3.7
-        },
-        {
-          "date": "2023-10-01",
-          "value": 3.9
-        },
-        {
-          "date": "2023-11-01",
-          "value": 3.7
-        },
-        {
-          "date": "2023-12-01",
-          "value": 3.8
-        },
-        {
-          "date": "2024-01-01",
-          "value": 3.7
-        },
-        {
-          "date": "2024-02-01",
-          "value": 3.9
-        },
-        {
-          "date": "2024-03-01",
-          "value": 3.9
-        },
-        {
-          "date": "2024-04-01",
-          "value": 3.9
-        },
-        {
-          "date": "2024-05-01",
-          "value": 3.9
-        },
-        {
-          "date": "2024-06-01",
-          "value": 4.1
-        },
-        {
-          "date": "2024-07-01",
-          "value": 4.2
-        },
-        {
-          "date": "2024-08-01",
-          "value": 4.2
-        },
-        {
-          "date": "2024-09-01",
-          "value": 4.1
-        },
-        {
-          "date": "2024-10-01",
-          "value": 4.1
-        },
-        {
-          "date": "2024-11-01",
-          "value": 4.2
-        },
-        {
-          "date": "2024-12-01",
-          "value": 4.1
-        },
-        {
-          "date": "2025-01-01",
-          "value": 4.0
-        },
-        {
-          "date": "2025-02-01",
-          "value": 4.2
-        },
-        {
-          "date": "2025-03-01",
-          "value": 4.2
-        },
-        {
-          "date": "2025-04-01",
-          "value": 4.2
-        },
-        {
-          "date": "2025-05-01",
-          "value": 4.3
-        },
-        {
-          "date": "2025-06-01",
-          "value": 4.1
-        },
-        {
-          "date": "2025-07-01",
-          "value": 4.3
-        },
-        {
-          "date": "2025-08-01",
-          "value": 4.3
-        },
-        {
-          "date": "2025-09-01",
-          "value": 4.4
-        },
-        {
-          "date": "2025-11-01",
-          "value": 4.5
-        },
-        {
-          "date": "2025-12-01",
-          "value": 4.4
-        },
-        {
-          "date": "2026-01-01",
-          "value": 4.3
-        },
-        {
-          "date": "2026-02-01",
-          "value": 4.4
-        },
-        {
-          "date": "2026-03-01",
-          "value": 4.3
-        },
-        {
-          "date": "2026-04-01",
-          "value": 4.3
-        },
-        {
-          "date": "2026-05-01",
-          "value": 4.3
-        },
-        {
-          "date": "2026-06-01",
-          "value": 4.2
-        },
-        {
-          "date": "2026-07-01",
-          "value": 4.1
-        },
-        {
-          "date": "2026-08-01",
-          "value": 4.1
-        },
-        {
-          "date": "2026-09-01",
-          "value": 4.2
-        },
-        {
-          "date": "2026-10-01",
-          "value": 4.1
-        },
-        {
-          "date": "2026-11-01",
-          "value": 4.0
-        }
-      ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/UNRATE",
-      "retrieved_at": "2026-12-21T16:45:24.486706+00:00",
-      "status": "ok"
+      "retrieved_at": "2026-12-21T23:30:12.333113+00:00",
+      "status": "error",
+      "error": "Server error '500 Internal Server Error' for url 'https://api.stlouisfed.org/fred/series/observations?series_id=UNRATE&api_key=010371d03ed953c5f628871dc404aada&file_type=json&sort_order=desc&limit=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
     },
     {
       "series_id": "FEDFUNDS",
       "name": "Effective federal funds rate",
       "category": "policy",
       "unit": "percent",
-      "latest": {
-        "date": "2026-11-01",
-        "value": 3.88
-      },
-      "previous": {
-        "date": "2026-10-01",
-        "value": 3.88
-      },
-      "change": 0.0,
-      "history": [
-        {
-          "date": "2022-12-01",
-          "value": 4.1
-        },
-        {
-          "date": "2023-01-01",
-          "value": 4.33
-        },
-        {
-          "date": "2023-02-01",
-          "value": 4.57
-        },
-        {
-          "date": "2023-03-01",
-          "value": 4.65
-        },
-        {
-          "date": "2023-04-01",
-          "value": 4.83
-        },
-        {
-          "date": "2023-05-01",
-          "value": 5.06
-        },
-        {
-          "date": "2023-06-01",
-          "value": 5.08
-        },
-        {
-          "date": "2023-07-01",
-          "value": 5.12
-        },
-        {
-          "date": "2023-08-01",
-          "value": 5.33
-        },
-        {
-          "date": "2023-09-01",
-          "value": 5.33
-        },
-        {
-          "date": "2023-10-01",
-          "value": 5.33
-        },
-        {
-          "date": "2023-11-01",
-          "value": 5.33
-        },
-        {
-          "date": "2023-12-01",
-          "value": 5.33
-        },
-        {
-          "date": "2024-01-01",
-          "value": 5.33
-        },
-        {
-          "date": "2024-02-01",
-          "value": 5.33
-        },
-        {
-          "date": "2024-03-01",
-          "value": 5.33
-        },
-        {
-          "date": "2024-04-01",
-          "value": 5.33
-        },
-        {
-          "date": "2024-05-01",
-          "value": 5.33
-        },
-        {
-          "date": "2024-06-01",
-          "value": 5.33
-        },
-        {
-          "date": "2024-07-01",
-          "value": 5.33
-        },
-        {
-          "date": "2024-08-01",
-          "value": 5.33
-        },
-        {
-          "date": "2024-09-01",
-          "value": 5.13
-        },
-        {
-          "date": "2024-10-01",
-          "value": 4.83
-        },
-        {
-          "date": "2024-11-01",
-          "value": 4.64
-        },
-        {
-          "date": "2024-12-01",
-          "value": 4.48
-        },
-        {
-          "date": "2025-01-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-02-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-03-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-04-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-05-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-06-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-07-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-08-01",
-          "value": 4.33
-        },
-        {
-          "date": "2025-09-01",
-          "value": 4.22
-        },
-        {
-          "date": "2025-10-01",
-          "value": 4.09
-        },
-        {
-          "date": "2025-11-01",
-          "value": 3.88
-        },
-        {
-          "date": "2025-12-01",
-          "value": 3.72
-        },
-        {
-          "date": "2026-01-01",
-          "value": 3.64
-        },
-        {
-          "date": "2026-02-01",
-          "value": 3.64
-        },
-        {
-          "date": "2026-03-01",
-          "value": 3.64
-        },
-        {
-          "date": "2026-04-01",
-          "value": 3.64
-        },
-        {
-          "date": "2026-05-01",
-          "value": 3.63
-        },
-        {
-          "date": "2026-06-01",
-          "value": 3.63
-        },
-        {
-          "date": "2026-07-01",
-          "value": 3.63
-        },
-        {
-          "date": "2026-08-01",
-          "value": 3.63
-        },
-        {
-          "date": "2026-09-01",
-          "value": 3.75
-        },
-        {
-          "date": "2026-10-01",
-          "value": 3.88
-        },
-        {
-          "date": "2026-11-01",
-          "value": 3.88
-        }
-      ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-      "retrieved_at": "2026-12-21T16:45:24.533140+00:00",
-      "status": "ok"
+      "retrieved_at": "2026-12-21T23:30:10.652803+00:00",
+      "status": "error",
+      "error": "Server error '500 Internal Server Error' for url 'https://api.stlouisfed.org/fred/series/observations?series_id=FEDFUNDS&api_key=010371d03ed953c5f628871dc404aada&file_type=json&sort_order=desc&limit=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
     }
   ],
   "source_checks": [
@@ -3088,7 +1709,7 @@
       "name": "BLS release calendar",
       "url": "https://www.bls.gov/schedule/news_release/",
       "http_status": 200,
-      "checked_at": "2026-12-21T16:45:23.686506+00:00",
+      "checked_at": "2026-12-21T23:30:02.515249+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     },
@@ -3097,7 +1718,7 @@
       "name": "BEA release schedule",
       "url": "https://www.bea.gov/news/schedule",
       "http_status": 200,
-      "checked_at": "2026-12-21T16:45:23.758907+00:00",
+      "checked_at": "2026-12-21T23:30:02.883672+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     },
@@ -3106,7 +1727,7 @@
       "name": "Federal Reserve calendar",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "http_status": 200,
-      "checked_at": "2026-12-21T16:45:23.469499+00:00",
+      "checked_at": "2026-12-21T23:30:02.508972+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     },
@@ -3115,7 +1736,7 @@
       "name": "US Treasury announcements",
       "url": "https://home.treasury.gov/news/press-releases",
       "http_status": 200,
-      "checked_at": "2026-12-21T16:45:23.443698+00:00",
+      "checked_at": "2026-12-21T23:30:02.389015+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     }
@@ -3125,6 +1746,15 @@
       "feed": "fed_press",
       "status": "ok",
       "items": [
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "published_at": "Mon, 21 Dec 2026 21:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
         {
           "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
           "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -3207,19 +1837,19 @@
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         },
         {
-          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-          "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+          "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
           "source": "Federal Reserve press releases",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
           "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
           "classification": "OFFICIAL_SOURCE_UPDATE",
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         },
         {
-          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-          "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+          "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
           "source": "Federal Reserve press releases",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
           "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
           "classification": "OFFICIAL_SOURCE_UPDATE",
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
@@ -3250,18 +1880,9 @@
           "published_at": "Fri, 20 Nov 2026 15:00:00 GMT",
           "classification": "OFFICIAL_SOURCE_UPDATE",
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
-        },
-        {
-          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-          "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-          "source": "Federal Reserve press releases",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-          "published_at": "Thu, 19 Nov 2026 16:00:00 GMT",
-          "classification": "OFFICIAL_SOURCE_UPDATE",
-          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         }
       ],
-      "retrieved_at": "2026-12-21T16:45:23.407351+00:00"
+      "retrieved_at": "2026-12-21T23:30:02.471780+00:00"
     },
     {
       "feed": "bls_news",
@@ -3277,12 +1898,12 @@
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         }
       ],
-      "retrieved_at": "2026-12-21T16:45:23.468008+00:00"
+      "retrieved_at": "2026-12-21T23:30:02.405944+00:00"
     }
   ],
   "coverage": {
     "fred_series_requested": 14,
-    "fred_series_received": 14,
+    "fred_series_received": 7,
     "calendar_events_parsed": 0,
     "news_items_ingested": 16
   },
@@ -3323,32 +1944,9 @@
       {
         "series_id": "CPILFESL",
         "name": "Core CPI index",
-        "status": "BASELINE_ONLY",
-        "last_observation_date": "2026-11-01",
-        "last_observation": 340.732,
-        "forecast_next_value": 341.721,
-        "empirical_error_band": {
-          "lower": 341.516,
-          "upper": 342.195333,
-          "coverage_claim": null,
-          "note": "Historical walk-forward error quantiles; not a statistically calibrated prediction interval."
-        },
-        "backtest": {
-          "test_observations": 12,
-          "mae": 0.297611,
-          "rmse": 0.396688,
-          "directional_accuracy_pct": 91.7,
-          "error_q10": -0.205,
-          "error_q90": 0.474333,
-          "method": "Expanding-window chronological backtest; no random shuffle."
-        },
-        "observations": 47,
-        "model": "Last value plus clipped mean of latest three changes",
-        "limitations": [
-          "Forecasts the next data value, not the market consensus.",
-          "Does not estimate release surprise probabilities.",
-          "Short history and revisions can distort results."
-        ]
+        "status": "INSUFFICIENT_HISTORY",
+        "observations": 0,
+        "forecast": null
       },
       {
         "series_id": "PCEPI",
@@ -3413,62 +2011,16 @@
       {
         "series_id": "PAYEMS",
         "name": "Nonfarm payrolls level (thousands)",
-        "status": "BASELINE_ONLY",
-        "last_observation_date": "2026-11-01",
-        "last_observation": 159209.0,
-        "forecast_next_value": 159211.0,
-        "empirical_error_band": {
-          "lower": 159094.0,
-          "upper": 159369.0,
-          "coverage_claim": null,
-          "note": "Historical walk-forward error quantiles; not a statistically calibrated prediction interval."
-        },
-        "backtest": {
-          "test_observations": 12,
-          "mae": 112.0,
-          "rmse": 130.883607,
-          "directional_accuracy_pct": 58.3,
-          "error_q10": -117.0,
-          "error_q90": 158.0,
-          "method": "Expanding-window chronological backtest; no random shuffle."
-        },
-        "observations": 48,
-        "model": "Last value plus clipped mean of latest three changes",
-        "limitations": [
-          "Forecasts the next data value, not the market consensus.",
-          "Does not estimate release surprise probabilities.",
-          "Short history and revisions can distort results."
-        ]
+        "status": "INSUFFICIENT_HISTORY",
+        "observations": 0,
+        "forecast": null
       },
       {
         "series_id": "UNRATE",
         "name": "Unemployment rate (percent)",
-        "status": "BASELINE_ONLY",
-        "last_observation_date": "2026-11-01",
-        "last_observation": 4.0,
-        "forecast_next_value": 3.966667,
-        "empirical_error_band": {
-          "lower": 3.833334,
-          "upper": 4.033334,
-          "coverage_claim": null,
-          "note": "Historical walk-forward error quantiles; not a statistically calibrated prediction interval."
-        },
-        "backtest": {
-          "test_observations": 12,
-          "mae": 0.097222,
-          "rmse": 0.10844,
-          "directional_accuracy_pct": 33.3,
-          "error_q10": -0.133333,
-          "error_q90": 0.066667,
-          "method": "Expanding-window chronological backtest; no random shuffle."
-        },
-        "observations": 47,
-        "model": "Last value plus clipped mean of latest three changes",
-        "limitations": [
-          "Forecasts the next data value, not the market consensus.",
-          "Does not estimate release surprise probabilities.",
-          "Short history and revisions can distort results."
-        ]
+        "status": "INSUFFICIENT_HISTORY",
+        "observations": 0,
+        "forecast": null
       }
     ],
     "consensus_surprise_model": {
