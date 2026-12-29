@@ -1,18 +1,18 @@
 {
   "schema_version": "0.3",
   "status": "LIVE_DATA",
-  "generated_at": "2026-12-29T16:21:37.960056+00:00",
+  "generated_at": "2026-12-29T22:38:34.281078+00:00",
   "timezone": "Africa/Nairobi",
   "gold_bias": "MIXED",
   "confidence": null,
   "assessment": {
     "bias": "MIXED",
-    "score": -1,
+    "score": 1,
     "confidence": null,
     "reason": "Rule-based daily change in 10Y real yield, broad USD and 10Y nominal yield.",
     "inputs": {
-      "DGS10_change": 0.01,
-      "DFII10_change": 0.01,
+      "DGS10_change": 0.0,
+      "DFII10_change": 0.0,
       "DTWEXBGS_change": -0.3334
     },
     "method": "Uncalibrated directional heuristic. Not a probability, forecast or trade entry."
@@ -21,6 +21,15 @@
   "calendar_status": "ok",
   "calendar_error": null,
   "updates": [
+    {
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "source": "Federal Reserve press releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "published_at": "Tue, 29 Dec 2026 19:00:00 GMT",
+      "classification": "OFFICIAL_SOURCE_UPDATE",
+      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+    },
     {
       "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
@@ -112,19 +121,19 @@
       "verification": "Official publisher feed; headline only, read source before interpreting market impact."
     },
     {
-      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "source": "Federal Reserve press releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
       "classification": "OFFICIAL_SOURCE_UPDATE",
       "verification": "Official publisher feed; headline only, read source before interpreting market impact."
     },
     {
-      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "source": "Federal Reserve press releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
       "classification": "OFFICIAL_SOURCE_UPDATE",
       "verification": "Official publisher feed; headline only, read source before interpreting market impact."
@@ -148,15 +157,6 @@
       "verification": "Official publisher feed; headline only, read source before interpreting market impact."
     },
     {
-      "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-      "source": "Federal Reserve press releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-      "published_at": "Fri, 20 Nov 2026 15:00:00 GMT",
-      "classification": "OFFICIAL_SOURCE_UPDATE",
-      "verification": "Official publisher feed; headline only, read source before interpreting market impact."
-    },
-    {
       "id": "bls_news-https://www.bls.gov/bls/",
       "title": "Major Economic Indicators Latest Numbers",
       "source": "BLS latest releases",
@@ -173,23 +173,15 @@
       "category": "rates",
       "unit": "percent",
       "latest": {
-        "date": "2026-12-24",
+        "date": "2026-12-28",
         "value": 5.04
       },
       "previous": {
-        "date": "2026-12-23",
-        "value": 5.03
+        "date": "2026-12-24",
+        "value": 5.04
       },
-      "change": 0.01,
+      "change": 0.0,
       "history": [
-        {
-          "date": "2026-10-20",
-          "value": 5.12
-        },
-        {
-          "date": "2026-10-21",
-          "value": 5.13
-        },
         {
           "date": "2026-10-22",
           "value": 4.96
@@ -365,11 +357,15 @@
         {
           "date": "2026-12-24",
           "value": 5.04
+        },
+        {
+          "date": "2026-12-28",
+          "value": 5.04
         }
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "retrieved_at": "2026-12-29T16:21:37.844893+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.074420+00:00",
       "status": "ok"
     },
     {
@@ -378,23 +374,15 @@
       "category": "real_rates",
       "unit": "percent",
       "latest": {
-        "date": "2026-12-24",
+        "date": "2026-12-28",
         "value": 2.87
       },
       "previous": {
-        "date": "2026-12-23",
-        "value": 2.86
+        "date": "2026-12-24",
+        "value": 2.87
       },
-      "change": 0.01,
+      "change": 0.0,
       "history": [
-        {
-          "date": "2026-10-20",
-          "value": 2.77
-        },
-        {
-          "date": "2026-10-21",
-          "value": 2.76
-        },
         {
           "date": "2026-10-22",
           "value": 2.64
@@ -570,11 +558,15 @@
         {
           "date": "2026-12-24",
           "value": 2.87
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2.87
         }
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DFII10",
-      "retrieved_at": "2026-12-29T16:21:37.780546+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.132165+00:00",
       "status": "ok"
     },
     {
@@ -779,7 +771,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-      "retrieved_at": "2026-12-29T16:21:37.841730+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.254482+00:00",
       "status": "ok"
     },
     {
@@ -984,7 +976,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
-      "retrieved_at": "2026-12-29T16:21:37.844266+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.269208+00:00",
       "status": "ok"
     },
     {
@@ -1189,7 +1181,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-      "retrieved_at": "2026-12-29T16:21:37.959177+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.173239+00:00",
       "status": "ok"
     },
     {
@@ -1398,7 +1390,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "retrieved_at": "2026-12-29T16:21:37.934762+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.151897+00:00",
       "status": "ok"
     },
     {
@@ -1611,7 +1603,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "retrieved_at": "2026-12-29T16:21:37.843277+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.171203+00:00",
       "status": "ok"
     },
     {
@@ -1820,7 +1812,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-      "retrieved_at": "2026-12-29T16:21:37.813573+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.223589+00:00",
       "status": "ok"
     },
     {
@@ -2029,7 +2021,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
-      "retrieved_at": "2026-12-29T16:21:37.872076+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.193554+00:00",
       "status": "ok"
     },
     {
@@ -2242,7 +2234,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PCEPI",
-      "retrieved_at": "2026-12-29T16:21:37.833144+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.154718+00:00",
       "status": "ok"
     },
     {
@@ -2455,7 +2447,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
-      "retrieved_at": "2026-12-29T16:21:37.858677+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.152506+00:00",
       "status": "ok"
     },
     {
@@ -2668,7 +2660,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
-      "retrieved_at": "2026-12-29T16:21:37.842355+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.219109+00:00",
       "status": "ok"
     },
     {
@@ -2877,7 +2869,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/UNRATE",
-      "retrieved_at": "2026-12-29T16:21:37.838847+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.160458+00:00",
       "status": "ok"
     },
     {
@@ -3090,7 +3082,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-      "retrieved_at": "2026-12-29T16:21:37.835810+00:00",
+      "retrieved_at": "2026-12-29T22:38:34.280149+00:00",
       "status": "ok"
     }
   ],
@@ -3100,7 +3092,7 @@
       "name": "BLS release calendar",
       "url": "https://www.bls.gov/schedule/news_release/",
       "http_status": 200,
-      "checked_at": "2026-12-29T16:21:36.896126+00:00",
+      "checked_at": "2026-12-29T22:38:33.484402+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     },
@@ -3109,7 +3101,7 @@
       "name": "BEA release schedule",
       "url": "https://www.bea.gov/news/schedule",
       "http_status": 200,
-      "checked_at": "2026-12-29T16:21:36.849599+00:00",
+      "checked_at": "2026-12-29T22:38:33.537341+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     },
@@ -3118,7 +3110,7 @@
       "name": "Federal Reserve calendar",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "http_status": 200,
-      "checked_at": "2026-12-29T16:21:36.827321+00:00",
+      "checked_at": "2026-12-29T22:38:33.080575+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     },
@@ -3127,7 +3119,7 @@
       "name": "US Treasury announcements",
       "url": "https://home.treasury.gov/news/press-releases",
       "http_status": 200,
-      "checked_at": "2026-12-29T16:21:36.803479+00:00",
+      "checked_at": "2026-12-29T22:38:33.020927+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     }
@@ -3137,6 +3129,15 @@
       "feed": "fed_press",
       "status": "ok",
       "items": [
+        {
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+          "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+          "source": "Federal Reserve press releases",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+          "published_at": "Tue, 29 Dec 2026 19:00:00 GMT",
+          "classification": "OFFICIAL_SOURCE_UPDATE",
+          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
+        },
         {
           "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
           "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
@@ -3228,19 +3229,19 @@
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         },
         {
-          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-          "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+          "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
           "source": "Federal Reserve press releases",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
           "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
           "classification": "OFFICIAL_SOURCE_UPDATE",
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         },
         {
-          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-          "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+          "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
           "source": "Federal Reserve press releases",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
           "published_at": "Wed, 25 Nov 2026 20:00:00 GMT",
           "classification": "OFFICIAL_SOURCE_UPDATE",
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
@@ -3262,18 +3263,9 @@
           "published_at": "Fri, 20 Nov 2026 21:15:00 GMT",
           "classification": "OFFICIAL_SOURCE_UPDATE",
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
-        },
-        {
-          "id": "fed_press-https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-          "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-          "source": "Federal Reserve press releases",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-          "published_at": "Fri, 20 Nov 2026 15:00:00 GMT",
-          "classification": "OFFICIAL_SOURCE_UPDATE",
-          "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         }
       ],
-      "retrieved_at": "2026-12-29T16:21:36.825941+00:00"
+      "retrieved_at": "2026-12-29T22:38:32.996385+00:00"
     },
     {
       "feed": "bls_news",
@@ -3289,7 +3281,7 @@
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         }
       ],
-      "retrieved_at": "2026-12-29T16:21:36.830709+00:00"
+      "retrieved_at": "2026-12-29T22:38:33.084072+00:00"
     }
   ],
   "coverage": {
