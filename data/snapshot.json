@@ -1,7 +1,7 @@
 {
   "schema_version": "0.3",
   "status": "LIVE_DATA",
-  "generated_at": "2026-12-31T22:33:36.947620+00:00",
+  "generated_at": "2027-01-01T03:40:03.213417+00:00",
   "timezone": "Africa/Nairobi",
   "gold_bias": "MIXED",
   "confidence": null,
@@ -365,7 +365,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "retrieved_at": "2026-12-31T22:33:36.841664+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.096272+00:00",
       "status": "ok"
     },
     {
@@ -566,7 +566,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DFII10",
-      "retrieved_at": "2026-12-31T22:33:36.788871+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.073698+00:00",
       "status": "ok"
     },
     {
@@ -771,7 +771,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-      "retrieved_at": "2026-12-31T22:33:36.828235+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.103957+00:00",
       "status": "ok"
     },
     {
@@ -976,7 +976,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
-      "retrieved_at": "2026-12-31T22:33:36.763524+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.111445+00:00",
       "status": "ok"
     },
     {
@@ -1181,7 +1181,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DEXJPUS",
-      "retrieved_at": "2026-12-31T22:33:36.765576+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.161158+00:00",
       "status": "ok"
     },
     {
@@ -1386,7 +1386,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-      "retrieved_at": "2026-12-31T22:33:36.805413+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.157878+00:00",
       "status": "ok"
     },
     {
@@ -1599,7 +1599,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-      "retrieved_at": "2026-12-31T22:33:36.906915+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.153073+00:00",
       "status": "ok"
     },
     {
@@ -1808,7 +1808,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-      "retrieved_at": "2026-12-31T22:33:36.815327+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.088223+00:00",
       "status": "ok"
     },
     {
@@ -2017,7 +2017,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
-      "retrieved_at": "2026-12-31T22:33:36.794301+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.146010+00:00",
       "status": "ok"
     },
     {
@@ -2230,7 +2230,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PCEPI",
-      "retrieved_at": "2026-12-31T22:33:36.744771+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.157176+00:00",
       "status": "ok"
     },
     {
@@ -2443,7 +2443,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
-      "retrieved_at": "2026-12-31T22:33:36.762654+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.083429+00:00",
       "status": "ok"
     },
     {
@@ -2656,7 +2656,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
-      "retrieved_at": "2026-12-31T22:33:36.946159+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.130067+00:00",
       "status": "ok"
     },
     {
@@ -2865,7 +2865,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/UNRATE",
-      "retrieved_at": "2026-12-31T22:33:36.764503+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.212404+00:00",
       "status": "ok"
     },
     {
@@ -3078,7 +3078,7 @@
       ],
       "source": "Federal Reserve Bank of St. Louis FRED",
       "source_url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-      "retrieved_at": "2026-12-31T22:33:36.851517+00:00",
+      "retrieved_at": "2027-01-01T03:40:03.127278+00:00",
       "status": "ok"
     }
   ],
@@ -3088,7 +3088,7 @@
       "name": "BLS release calendar",
       "url": "https://www.bls.gov/schedule/news_release/",
       "http_status": 200,
-      "checked_at": "2026-12-31T22:33:34.910700+00:00",
+      "checked_at": "2027-01-01T03:40:02.084168+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     },
@@ -3097,7 +3097,7 @@
       "name": "BEA release schedule",
       "url": "https://www.bea.gov/news/schedule",
       "http_status": 200,
-      "checked_at": "2026-12-31T22:33:34.580589+00:00",
+      "checked_at": "2027-01-01T03:40:02.168797+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     },
@@ -3106,7 +3106,7 @@
       "name": "Federal Reserve calendar",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "http_status": 200,
-      "checked_at": "2026-12-31T22:33:34.603733+00:00",
+      "checked_at": "2027-01-01T03:40:01.974325+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     },
@@ -3115,7 +3115,7 @@
       "name": "US Treasury announcements",
       "url": "https://home.treasury.gov/news/press-releases",
       "http_status": 200,
-      "checked_at": "2026-12-31T22:33:34.629678+00:00",
+      "checked_at": "2027-01-01T03:40:01.830749+00:00",
       "reachable": true,
       "note": "Reachability only; calendar events come from the FRED release-date API."
     }
@@ -3261,7 +3261,7 @@
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         }
       ],
-      "retrieved_at": "2026-12-31T22:33:34.601148+00:00"
+      "retrieved_at": "2027-01-01T03:40:01.859899+00:00"
     },
     {
       "feed": "bls_news",
@@ -3277,7 +3277,7 @@
           "verification": "Official publisher feed; headline only, read source before interpreting market impact."
         }
       ],
-      "retrieved_at": "2026-12-31T22:33:34.794496+00:00"
+      "retrieved_at": "2027-01-01T03:40:01.969514+00:00"
     }
   ],
   "coverage": {
